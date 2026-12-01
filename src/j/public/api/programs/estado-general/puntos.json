@@ -1,0 +1,77 @@
+{
+  "slug": "estado-general",
+  "kicker": "Oficio · suma de la casa",
+  "title": "Lo que la cohorte lleva integrado",
+  "intro": "El estado general suma el oficio de todas las mesas. La curva es de la casa, no de una persona.",
+  "pointsName": "Oficio de la casa",
+  "pointsTotal": 1480,
+  "chartTitle": "Oficio acumulado de la cohorte",
+  "listIntro": "El peldaño de la casa",
+  "timelineIntro": "El mismo camino, leído como escenas",
+  "currentLevelLabel": "La casa está aquí",
+  "chart": [
+    { "date": "20 oct", "total": 420, "change": 420 },
+    { "date": "27 oct", "total": 690, "change": 270 },
+    { "date": "3 nov", "total": 910, "change": 220 },
+    { "date": "10 nov", "total": 1180, "change": 270 },
+    { "date": "17 nov", "total": 1480, "change": 300 }
+  ],
+  "levels": [
+    { "value": 800, "color": "var(--chart-3)" },
+    { "value": 2000, "color": "var(--chart-2)" }
+  ],
+  "boost": {
+    "name": "Semana de bienvenida",
+    "status": "active",
+    "description": "Esta semana el oficio de toda la casa cuenta doble.",
+    "multiplier": 2,
+    "endDate": "2026-11-22T18:00:00+01:00"
+  },
+  "boostCta": "Sigue en esta pantalla",
+  "levelList": [
+    { "id": "arranque", "name": "Arranque", "description": "La casa todavía se presenta.", "points": 0, "iconType": "beginner" },
+    { "id": "coro", "name": "Coro", "description": "Ya hay varias voces en la clasificación.", "points": 400, "iconType": "novice" },
+    { "id": "mesa", "name": "Mesas en juego", "description": "Los equipos se distinguen en el podio.", "points": 900, "iconType": "intermediate" },
+    { "id": "casa", "name": "Casa con relato", "description": "El ranking ya se puede contar fuera.", "points": 1600, "iconType": "professional" },
+    { "id": "escuela", "name": "Escuela", "description": "Otra cohorte podría entrar por esta.", "points": 2400, "iconType": "master" }
+  ],
+  "levelTimeline": [
+    { "id": "arranque", "name": "Arranque", "description": "La casa todavía se presenta.", "points": 0 },
+    { "id": "coro", "name": "Coro", "description": "Ya hay varias voces en la clasificación.", "points": 400 },
+    {
+      "id": "mesa",
+      "name": "Mesas en juego",
+      "description": "Los equipos se distinguen en el podio.",
+      "points": 900,
+      "subLevels": [
+        { "name": "Primer podio", "points": 900 },
+        { "name": "Tabla llena", "points": 1200 }
+      ]
+    },
+    { "id": "casa", "name": "Casa con relato", "description": "El ranking ya se puede contar fuera.", "points": 1600 },
+    { "id": "escuela", "name": "Escuela", "description": "Otra cohorte podría entrar por esta.", "points": 2400 }
+  ],
+  "awards": [
+    {
+      "id": "g3",
+      "awarded": 300,
+      "date": "2026-11-19T12:00:00+01:00",
+      "total": 1480,
+      "trigger": { "id": "semana", "type": "metric", "points": 300, "metricName": "Cierre de la semana de bienvenida" }
+    },
+    {
+      "id": "g2",
+      "awarded": 270,
+      "date": "2026-11-12T12:00:00+01:00",
+      "total": 1180,
+      "trigger": { "id": "taller", "type": "metric", "points": 270, "metricName": "Taller de voz de la cohorte" }
+    },
+    {
+      "id": "g1",
+      "awarded": 220,
+      "date": "2026-11-05T12:00:00+01:00",
+      "total": 910,
+      "trigger": { "id": "mesas", "type": "metric", "points": 220, "metricName": "Las mesas entran en el podio" }
+    }
+  ]
+}

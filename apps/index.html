@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prototipo — apps</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link id="ds-tokens" rel="stylesheet" href="/prototipo/tokens/a-b.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--background);
+        color: var(--foreground);
+        font-family: var(--font-family-sans);
+        line-height: var(--leading-normal);
+      }
+
+      main {
+        width: min(46rem, calc(100% - 2rem));
+        margin: 0 auto;
+        padding: 3rem 0 4rem;
+      }
+
+      header p {
+        margin: 0.5rem 0 0;
+        color: var(--muted-foreground);
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 1.75rem;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+      }
+
+      ol {
+        list-style: none;
+        margin: 2rem 0 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0.85rem;
+      }
+
+      a {
+        display: grid;
+        grid-template-columns: 2.5rem 1fr;
+        gap: 1rem;
+        align-items: start;
+        padding: 1.15rem 1.2rem;
+        text-decoration: none;
+        color: inherit;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+      }
+
+      a:hover {
+        border-color: var(--ring);
+      }
+
+      a:focus-visible {
+        outline: 2px solid var(--ring);
+        outline-offset: 2px;
+      }
+
+      .letter {
+        display: grid;
+        place-items: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        margin-top: 0.05rem;
+        border-radius: var(--radius);
+        background: var(--primary);
+        color: var(--primary-foreground);
+        font-weight: 600;
+        text-transform: uppercase;
+      }
+
+      .copy {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        min-width: 0;
+      }
+
+      h2 {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 600;
+      }
+
+      p {
+        margin: 0;
+      }
+
+      .desc {
+        color: var(--muted-foreground);
+        font-size: var(--font-size-sm);
+        line-height: 1.55;
+      }
+
+      .desc code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.92em;
+        color: var(--foreground);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Prototipo</h1>
+        <p>
+          Directorio de las apps estáticas. Cada una estudia una pieza de la
+          arquitectura del player, aislada del resto.
+        </p>
+      </header>
+      <ol>
+        <li>
+          <a href="/prototipo/a/">
+            <span class="letter">a</span>
+            <div class="copy">
+              <h2>Tailwind y tokens</h2>
+              <p class="desc">
+                Estudia la marca fuera del bundle. Las utilidades
+                (<code>bg-primary</code>, <code>text-muted-foreground</code>,
+                radio, tipografía) se compilan una vez y solo leen variables
+                semánticas. El valor —azul, violeta, verde o rosa, y el remap de
+                <code>.dark</code>— llega en un CSS de
+                <code>apps/tokens/</code> enlazado por
+                <code>#ds-tokens</code>. Cambiar el preset recarga esa hoja, sin
+                rebuild. La pantalla está escrita a mano, sin
+                <code>@prototipos/ui</code>, para aislar esa capa.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/b/">
+            <span class="letter">b</span>
+            <div class="copy">
+              <h2>Segunda familia</h2>
+              <p class="desc">
+                Estudia que el mismo contrato sirva a otra app. Comparte las
+                utilidades semánticas de A y el catálogo de presets, y arranca
+                en <code>b-a</code> (verde). Dos builds independientes no
+                duplican los tokens ni se recompilan cuando uno cambia de
+                marca: cada <code>index.html</code> apunta su
+                <code>#ds-tokens</code> y el look lo resuelve el servidor en
+                runtime.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/c/">
+            <span class="letter">c</span>
+            <div class="copy">
+              <h2>Design system</h2>
+              <p class="desc">
+                Estudia el paquete <code>@prototipos/ui</code> al estilo shadcn
+                monorepo. Button, Input, Label, Card y Dialog se importan por
+                ruta (<code>@prototipos/ui/components/button</code>), no desde
+                un barril. El Dialog es Radix: foco atrapado, Escape, portal y
+                devolución del foco al cerrar. Los componentes no conocen el
+                preset ni colores de marca. El CSS de la app importa
+                <code>globals.css</code> —solo el puente <code>@theme</code>— y
+                declara <code>@source</code> sobre el paquete para que Tailwind
+                vea las clases que viven ahí.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/d/">
+            <span class="letter">d</span>
+            <div class="copy">
+              <h2>Panel y assets</h2>
+              <p class="desc">
+                Estudia la imagen de look como token, no como URL dentro del
+                componente. El preset define <code>--asset-panel</code> con un
+                SVG de <code>apps/assets/images/</code>;
+                <code>--image-panel</code> lo expone y <code>bg-panel</code> lo
+                consume. Hay dos vías con la misma utilidad: un Panel propio
+                (<code>components/custom</code>) que lleva el fondo en su raíz,
+                y la Table de shadcn intacta —envuelta, o con
+                <code>className</code> en el <code>&lt;table&gt;</code>—. Table
+                no importa assets. Cambiar preset cambia imagen y
+                <code>--panel-foreground</code> sin rebuild.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/e/">
+            <span class="letter">e</span>
+            <div class="copy">
+              <h2>Árbol anidado</h2>
+              <p class="desc">
+                Estudia un explorador de varios niveles compuesto solo con el
+                catálogo shadcn/Radix: Collapsible anidados, Checkbox,
+                DropdownMenu, Breadcrumb, ScrollArea, Badge, Separator y Card.
+                Selección, marcado múltiple, menú de nodo y migas salen de esas
+                piezas. No hay un componente de árbol en
+                <code>components/custom</code>: la pregunta es si esa
+                composición basta antes de inventar un widget propio.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/f/">
+            <span class="letter">f</span>
+            <div class="copy">
+              <h2>Router</h2>
+              <p class="desc">
+                Estudia TanStack Router por ficheros con code splitting
+                automático, como catálogo de URLs del player. Rutas planas
+                hermanas (<code>/ranking</code>, <code>/profile</code>,
+                <code>/self-eval</code>) y un anidado
+                <code>/p/$program</code> cuyo layout es un chunk distinto de
+                home, journey y <code>rankings/$ranking</code>. Tokens y
+                navegación quedan en <code>__root</code>. Al entrar en un
+                programa carga el layout; al cambiar de subruta, solo el hijo.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/g/">
+            <span class="letter">g</span>
+            <div class="copy">
+              <h2>Packs</h2>
+              <p class="desc">
+                Estudia separar el dato de la experiencia y el código del pack.
+                <code>bootstrap/programs.json</code> trae en runtime
+                <code>packId</code>, preset de tokens, tema (léxico y tagline),
+                navegación y <code>features</code>, sin rebuild. El loader de
+                <code>/p/$program</code> aplica el preset, resuelve la nav y
+                hace <code>import()</code> de <code>essential</code> o
+                <code>journey</code>. Las rutas son fijas y delegan la UI en
+                <code>pack.screens</code>. Si
+                <code>features.rankings</code> es false, ese ítem desaparece
+                sin tocar el pack. Un pack o una ruta nueva sí exigen deploy.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/h/">
+            <span class="letter">h</span>
+            <div class="copy">
+              <h2>Query</h2>
+              <p class="desc">
+                Estudia la capa de datos: TanStack Query junto al router. Cada
+                loader hace <code>ensureQueryData</code> antes de pintar; la
+                pantalla usa <code>useSuspenseQuery</code> sobre la caché ya
+                llena, sin waterfall. Las query keys van por dominio (lista,
+                home, journey, ranking) y la API es JSON estático en
+                <code>apps/h/api/</code>. El hover
+                (<code>defaultPreload: intent</code>) precarga código y datos.
+                Invalidar el ranking vuelve a leer el JSON; editar esos
+                ficheros no exige rebuild.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/i/">
+            <span class="letter">i</span>
+            <div class="copy">
+              <h2>Motion</h2>
+              <p class="desc">
+                Estudia el reparto de animación del spec, no el player entero.
+                Motion cubre la UI: lista con <code>layout</code>, muelle del
+                puntaje y diálogos. El router usa View Transitions
+                (<code>route</code>, <code>forward</code>, <code>back</code>),
+                con fallback Motion si no hay API; una fila y el panel de
+                <code>/paneles</code> comparten el nombre
+                <code>hero-player</code>. En <code>/celebrar</code> una cola
+                (XP, nivel, top, unidad) dispara confetti, dotLottie y Rive,
+                cada uno con <code>import()</code> al abrirse.
+                <code>prefers-reduced-motion</code> anula transiciones, confetti
+                y reproductores.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/j/">
+            <span class="letter">j</span>
+            <div class="copy">
+              <h2>Trophy</h2>
+              <p class="desc">
+                Estudia componer racha, insignias, oficio y ranking con el
+                catálogo Trophy ya instalado en <code>@prototipos/ui</code>,
+                sin reimplementar los bloques. La base de datos es la de H:
+                Router, Query, <code>ensureQueryData</code> y JSON en
+                <code>apps/j/api/</code>. Dos relatos: Integración (el oficio
+                de quien entra) y Estado general (la casa: podios, listas y la
+                cohorte). «Recargar JSON» invalida la caché y vuelve a leer el
+                fichero, sin rebuild.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/k/">
+            <span class="letter">k</span>
+            <div class="copy">
+              <h2>Player dinámico</h2>
+              <p class="desc">
+                Estudia el Player 0.0.1 con el árbol de rutas ensamblado en
+                runtime. <code>tenants/norte.json</code> y
+                <code>tenants/sur.json</code> deciden rutas, dock y preset de
+                tokens (<code>a-a</code> y <code>b-a</code>) sin rebuild. Cada
+                pantalla es un <code>import()</code> y solo se descarga si el
+                JSON activo la nombra. El quiz es el único flujo con estado;
+                el resto pinta JSON. Cambiar de tenant recarga y crea otro
+                router. No hay guardias de rol.
+              </p>
+            </div>
+          </a>
+        </li>
+      </ol>
+    </main>
+  </body>
+</html>

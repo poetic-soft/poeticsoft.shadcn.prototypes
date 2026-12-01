@@ -1,0 +1,25 @@
+src/k/ — Player 0.0.1. El árbol de rutas se ensambla en runtime desde JSON.
+│
+├── public/tenants/             definición de rutas (→ apps/k/tenants/). Editar sin rebuild
+│   ├── index.json              catálogo: norte · sur
+│   ├── norte.json              dock completo, tokens a-a. Incluye el quiz
+│   └── sur.json                dock corto, tokens b-a. Sin quiz, puntos ni avisos
+├── public/content/             datos de cada pantalla. El loader hace fetch
+│   ├── norte/                  entrar, inicio, actividad, quiz, texto, ranking, puntos, avisos
+│   ├── sur/                    inicio, texto, ranking
+│   └── shared/plano.svg        ilustración de contenido, no de marca
+│
+├── router/
+│   ├── types.ts                nodo JSON, tenant, ítem de dock
+│   ├── registry.ts             clave → import() de cada pantalla (chunk propio)
+│   ├── routerBuilder.ts        JSON → createRoute + lazyRouteComponent + loader
+│   └── menuBuilder.ts          el mismo JSON, solo nodos con menu
+├── bootstrap/load.ts           fetch sin caché y #ds-tokens
+├── shell/                      marco, dock abajo, conmutador de tenant, outlet
+├── screens/                    Entrar · Inicio · Quiz · Texto · Ranking · Puntos · Avisos
+│
+Norte: /prototipo/k/?tenant=norte
+Sur:   /prototipo/k/?tenant=sur
+Cambiar de tenant recarga la página: el router se crea otra vez con el otro JSON.
+El quiz (opción → alerta → resultado) es el único flujo con estado. El resto pinta el JSON.
+No hay beforeLoad: este corte no simula roles.

@@ -1,0 +1,23 @@
+{
+  "title": "Actividad",
+  "description": "En esta cuadrilla la actividad es solo la lectura. No hay quiz.",
+  "heading": "Cómo se entra",
+  "paragraphs": [
+    "La cuadrilla sur no abre partidas desde el player. El primer día es una lectura: quién es la cuadrilla, dónde se firma y a quién se avisa si el tajo cambia.",
+    "Cuando termine la lectura, el ranking muestra en qué puesto quedaste la semana pasada. Los puntos y los avisos no están en esta definición."
+  ],
+  "image": "content/shared/plano.svg",
+  "imageAlt": "Plano sencillo del acceso a la obra",
+  "notice": {
+    "title": "Aviso",
+    "description": "Si no reconoces el tajo, no entres: avisa a quien lleva la partida."
+  },
+  "list": {
+    "title": "Al llegar",
+    "items": [
+      "Lee esta pantalla.",
+      "Localiza a quien lleva la partida.",
+      "Espera a que te anoten."
+    ]
+  }
+}

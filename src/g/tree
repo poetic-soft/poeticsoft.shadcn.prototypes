@@ -1,0 +1,43 @@
+src/g/ — App G: bootstrap JSON + ExperiencePack (§3 runtime/pack, §4.2, §5.1)
+│
+├── package.json / components.json / tsconfig / vite* / index.*
+├── main.tsx                  Router + basepath /prototipo/g
+├── routeTree.gen.ts          Generado (no editar)
+│
+├── public/bootstrap/
+│   └── programs.json         ★ Config runtime (dato). Se copia a apps/g/bootstrap/
+│                             Editar apps/g/bootstrap/programs.json + recargar = sin rebuild
+│
+├── bootstrap/
+│   ├── types.ts              Tipos del JSON (ProgramBootstrap, theme, nav, features)
+│   ├── load.ts               fetch programs.json · resolveNav · applyTokensPreset
+│   └── ConfigStrip.tsx       UI de depuración: muestra config JSON aplicada
+│
+├── pack/
+│   └── PackContext.tsx       pack (código) + program (JSON) activos
+│
+├── packs/                    Código de experiencia (sí requiere deploy si cambia)
+│   ├── types.ts              Contrato ExperiencePack (subset)
+│   ├── programs.ts           Compat → reexport bootstrap/load
+│   ├── registry.ts           import() esencial|journey
+│   ├── shared-data.ts        Demo units/ranking
+│   ├── essential.tsx         Layout nav + ranking table
+│   └── journey.tsx           Layout sidebar + ranking podium
+│
+└── routes/
+    ├── __root.tsx            Shell; lista programas desde JSON
+    ├── index.tsx             Selector; explica fetch del bootstrap
+    └── p/$program/
+        ├── route.tsx         Loader: JSON → loadPack + tokens + resolveNav
+        ├── index.tsx         pack.screens.Home + tagline del theme
+        ├── journey.tsx       pack.screens.Journey
+        └── rankings/$ranking.tsx  pack.screens.Rankings
+
+Flujo:
+  fetch bootstrap/programs.json
+    → packId / tokens / theme / navigation / features
+  import() del pack nombrado
+  rutas fijas delegan en pack.screens; labels de nav = theme.lexicon
+
+Sin rebuild: cambiar JSON en apps/g/bootstrap/
+Con deploy: nuevo pack, nueva ruta, nuevo widget

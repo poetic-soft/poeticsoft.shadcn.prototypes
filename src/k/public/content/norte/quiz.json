@@ -1,0 +1,56 @@
+{
+  "title": "Quiz",
+  "description": "Señalizar el tajo.",
+  "questions": [
+    {
+      "id": "cinta",
+      "prompt": "¿Dónde se coloca la cinta de acotado antes de abrir el tajo?",
+      "options": [
+        {
+          "id": "dentro",
+          "label": "Dentro, pegada a la herramienta",
+          "correct": false,
+          "feedback": "La cinta marca el límite por fuera. Dentro no avisa a quien llega."
+        },
+        {
+          "id": "perimetro",
+          "label": "En el perímetro, antes de entrar",
+          "correct": true,
+          "feedback": "Primero el límite, después el trabajo. Quien llega ve el tajo cerrado."
+        },
+        {
+          "id": "final",
+          "label": "Al terminar, cuando ya está recogido",
+          "correct": false,
+          "feedback": "Al terminar se retira. Mientras hay gente, el perímetro tiene que estar puesto."
+        }
+      ]
+    },
+    {
+      "id": "parte",
+      "prompt": "¿Quién firma el parte antes de subir al andamio?",
+      "options": [
+        {
+          "id": "nadie",
+          "label": "Nadie: con el casco basta",
+          "correct": false,
+          "feedback": "El casco no sustituye el parte. Sin firma no se sube."
+        },
+        {
+          "id": "quien-sube",
+          "label": "Quien va a subir, y queda anotado en la partida",
+          "correct": true,
+          "feedback": "La firma es de quien sube. La partida guarda el nombre y la hora."
+        },
+        {
+          "id": "oficina",
+          "label": "Oficina, al día siguiente",
+          "correct": false,
+          "feedback": "La firma es antes de subir, no al día siguiente."
+        }
+      ]
+    }
+  ],
+  "resultTitle": "Unidad de señalización",
+  "resultDescription": "Puedes volver a intentar las dos preguntas. El resultado no se guarda."
+}

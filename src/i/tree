@@ -1,0 +1,37 @@
+src/i/ — Laboratorio de animación (docs/13 §8)
+│
+├── package.json / components.json / tsconfig / vite* / index.*
+├── main.tsx                  Router + basepath /prototipo/i
+│                             defaultViewTransition (tipos route|forward|back)
+│                             defaultPreload: intent
+├── routeTree.gen.ts          Generado (no editar)
+├── index.css                 @theme del UI + tokens de movimiento + View Transitions
+│
+├── motion/
+│   ├── preset.ts             duraciones + tipos de transición entre rutas
+│   ├── view-transition.ts    startViewTransition con fallback (reduced-motion / sin API)
+│   ├── confetti.ts           import() de canvas-confetti; colores desde tokens
+│   └── score.tsx             useSpring (número)
+│
+├── players/                  import() al abrir la celebración (§5.1)
+│   ├── lottie-badge.tsx      @lottiefiles/dotlottie-react
+│   └── rive-mascot.tsx       @rive-app/react-canvas (state machine bumpy, wasm local)
+│
+├── public/
+│   ├── lottie/badge.json     secuencia propia → apps/i/lottie/
+│   └── rive/mascot.riv       muestra del runtime Rive → apps/i/rive/
+│
+└── routes/
+    ├── __root.tsx            shell tokens/dark; outlet = pantalla
+    │                         fallback Motion si no hay View Transitions API
+    ├── index.tsx             /  lista reordenable (layout) + diálogo ficha
+    ├── paneles.tsx           /paneles  panel hero + hitos/notas + diálogo
+    └── celebrar.tsx          /celebrar  cola xp | nivel | top | unidad
+
+Tres rutas:
+  /          elementos: layout de lista, muelle del puntaje, diálogo
+  /paneles   pantallas: view transition interna + continuidad hero-player
+  /celebrar  celebraciones: confetti, dotLottie, Rive, de una en una
+
+Reduced motion: sin confetti, sin Lottie/Rive, duraciones a 0, sin view-transition-name.
+Librerías pesadas solo en el chunk de la celebración que las abre.

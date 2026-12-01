@@ -1,0 +1,21 @@
+{
+  "title": "Puntos",
+  "description": "Qué has sumado en esta unidad y por qué.",
+  "lines": [
+    {
+      "id": "senal",
+      "amount": "+20",
+      "reason": "Señalizaste el tajo antes de abrir la partida."
+    },
+    {
+      "id": "parte",
+      "amount": "+10",
+      "reason": "El parte quedó firmado antes de subir."
+    },
+    {
+      "id": "bases",
+      "amount": "+5",
+      "reason": "Leíste las bases de la cuadrilla."
+    }
+  ]
+}

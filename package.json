@@ -1,0 +1,45 @@
+{
+  "name": "prototipo",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "src/c",
+    "src/d",
+    "src/e",
+    "src/f",
+    "src/g",
+    "src/h",
+    "src/i",
+    "src/j",
+    "src/k"
+  ],
+  "scripts": {
+    "build": "npm run build:all",
+    "build:a": "tsc -p src/a && vite build --config src/a/vite.config.ts",
+    "build:b": "tsc -p src/b && vite build --config src/b/vite.config.ts",
+    "build:c": "tsc -p src/c && vite build --config src/c/vite.config.ts",
+    "build:d": "tsc -p src/d && vite build --config src/d/vite.config.ts",
+    "build:e": "tsc -p src/e && vite build --config src/e/vite.config.ts",
+    "build:f": "vite build --config src/f/vite.config.ts && tsc -p src/f",
+    "build:g": "vite build --config src/g/vite.config.ts && tsc -p src/g",
+    "build:h": "vite build --config src/h/vite.config.ts && tsc -p src/h",
+    "build:i": "vite build --config src/i/vite.config.ts && tsc -p src/i",
+    "build:j": "vite build --config src/j/vite.config.ts && tsc -p src/j",
+    "build:k": "vite build --config src/k/vite.config.ts && tsc -p src/k",
+    "build:all": "npm run build:a && npm run build:b && npm run build:c && npm run build:d && npm run build:e && npm run build:f && npm run build:g && npm run build:h && npm run build:i && npm run build:j && npm run build:k"
+  },
+  "dependencies": {
+    "@prototipos/ui": "*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}

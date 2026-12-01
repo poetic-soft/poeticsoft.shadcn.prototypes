@@ -1,0 +1,90 @@
+{
+  "slug": "integracion",
+  "kicker": "Onboarding · diseño y storytelling",
+  "title": "Tu primera semana en la casa",
+  "intro": "Llegas como especialista en diseño y storytelling. Esta semana no aprendes una herramienta: aprendes a integrar la racha, las insignias, el oficio y el ranking en un relato que la cohorte pueda habitar.",
+  "pointsName": "Oficio",
+  "pointsTotal": 190,
+  "streakLength": 6,
+  "streakSubtitle": "de relato",
+  "streakTitle": "Racha de relato",
+  "currentStreak": 6,
+  "longestStreak": 9,
+  "streakTotal": 14,
+  "streakAction": "Ver el calendario",
+  "howItWorksTitle": "Cómo se sostiene el relato",
+  "howItWorksItems": [
+    "Cada día dejas una pieza: una escena, un motivo o el nombre de una mecánica.",
+    "Si el día cuenta, la racha crece y el relato de la cohorte no se enfría.",
+    "Un día en blanco la corta. El 11 de noviembre usaste una pausa, no un silencio."
+  ],
+  "streak": [
+    { "periodStart": "2026-10-20", "periodEnd": "2026-10-28" },
+    { "periodStart": "2026-11-02", "periodEnd": "2026-11-06" },
+    { "periodStart": "2026-11-11", "periodEnd": "2026-11-11", "usedFreeze": true },
+    { "periodStart": "2026-11-15", "periodEnd": "2026-11-20" }
+  ],
+  "boost": {
+    "name": "Semana de bienvenida",
+    "status": "active",
+    "description": "Todo lo que integres en el relato esta semana cuenta doble.",
+    "multiplier": 2,
+    "endDate": "2026-11-22T18:00:00+01:00"
+  },
+  "boostCta": "Ver el oficio",
+  "unlockedLabel": "Insignias conseguidas",
+  "listTitle": "El arco de la integración",
+  "seeAllLabel": "Ver todas",
+  "highlightedIds": ["primer-relato", "mapa-de-jugadores", "voz-de-la-casa"],
+  "milestones": [
+    {
+      "id": "primer-relato",
+      "name": "Primer relato",
+      "description": "El texto con el que la cohorte entiende por qué entra.",
+      "trigger": "metric",
+      "rarity": 58,
+      "achievedAt": "2026-11-16T12:00:00+01:00"
+    },
+    {
+      "id": "mapa-de-jugadores",
+      "name": "Mapa de jugadores",
+      "description": "Personas, motivos y el momento en que el juego aparece.",
+      "trigger": "metric",
+      "rarity": 44,
+      "achievedAt": "2026-11-18T12:00:00+01:00"
+    },
+    {
+      "id": "voz-de-la-casa",
+      "name": "Voz de la casa",
+      "description": "El tono ya suena a la casa. Falta el último acto.",
+      "trigger": "metric",
+      "progress": 64,
+      "rarity": 27,
+      "achievedAt": "2026-11-19T12:00:00+01:00"
+    },
+    {
+      "id": "ritual-de-racha",
+      "name": "Ritual de racha",
+      "description": "Nueve días seguidos con una pieza de relato.",
+      "trigger": "streak",
+      "rarity": 18,
+      "achievedAt": null
+    },
+    {
+      "id": "insignia-de-oficio",
+      "name": "Insignia de oficio",
+      "description": "El nivel Autora de la casa, contado como una escena.",
+      "trigger": "metric",
+      "rarity": 9,
+      "achievedAt": null
+    },
+    {
+      "id": "cierre-de-cohorte",
+      "name": "Cierre de cohorte",
+      "description": "El relato final, cuando el ranking ya tiene sentido.",
+      "trigger": "api",
+      "rarity": 4,
+      "achievedAt": null
+    }
+  ]
+}

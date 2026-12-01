@@ -1,0 +1,8 @@
+{
+  "slug": "tour",
+  "title": "Tour Ciclista",
+  "greeting": "En la meta de hoy",
+  "xp": 2100,
+  "level": 6,
+  "nextUnit": "alpe-dhuez"
+}

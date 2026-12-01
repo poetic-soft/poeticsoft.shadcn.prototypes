@@ -1,0 +1,1 @@
+import{c as a,j as t}from"./main-DHLHMrp2.js";import{u as e}from"./PackContext-Bsa5PyQX.js";function g(){const{ranking:n}=a.useParams(),{pack:s,program:o}=e(),r=s.screens.Rankings;return t.jsx(r,{programSlug:o.slug,rankingKey:n})}export{g as component};

@@ -1,0 +1,15 @@
+{
+  "name": "@prototipos/app-c",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#components/*": "./components/*.tsx",
+    "#lib/*": "./lib/*.ts",
+    "#hooks/*": "./hooks/*.ts"
+  },
+  "dependencies": {
+    "@prototipos/ui": "*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

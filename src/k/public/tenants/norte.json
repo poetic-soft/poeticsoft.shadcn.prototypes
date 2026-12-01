@@ -1,0 +1,73 @@
+{
+  "id": "norte",
+  "label": "Cuadrilla Norte",
+  "tokens": "a-a",
+  "routes": [
+    {
+      "id": "shell",
+      "component": "shell",
+      "children": [
+        {
+          "path": "/",
+          "component": "entrar",
+          "loader": "load-json",
+          "data": "content/norte/entrar.json",
+          "menu": { "label": "Entrar", "icon": "log-in", "order": 1 }
+        },
+        {
+          "path": "/inicio",
+          "component": "inicio",
+          "loader": "load-json",
+          "data": "content/norte/inicio.json",
+          "menu": { "label": "Inicio", "icon": "home", "order": 2 }
+        },
+        {
+          "path": "/actividad",
+          "component": "outlet",
+          "menu": { "label": "Actividad", "icon": "book", "order": 3 },
+          "children": [
+            {
+              "path": "/",
+              "component": "actividad-hub",
+              "loader": "load-json",
+              "data": "content/norte/actividad.json"
+            },
+            {
+              "path": "/quiz",
+              "component": "quiz",
+              "loader": "load-json",
+              "data": "content/norte/quiz.json"
+            },
+            {
+              "path": "/texto",
+              "component": "texto",
+              "loader": "load-json",
+              "data": "content/norte/texto.json"
+            }
+          ]
+        },
+        {
+          "path": "/ranking",
+          "component": "ranking",
+          "loader": "load-json",
+          "data": "content/norte/ranking.json",
+          "menu": { "label": "Ranking", "icon": "trophy", "order": 4 }
+        },
+        {
+          "path": "/puntos",
+          "component": "puntos",
+          "loader": "load-json",
+          "data": "content/norte/puntos.json",
+          "menu": { "label": "Puntos", "icon": "star", "order": 5 }
+        },
+        {
+          "path": "/avisos",
+          "component": "avisos",
+          "loader": "load-json",
+          "data": "content/norte/avisos.json",
+          "menu": { "label": "Avisos", "icon": "bell", "order": 6 }
+        }
+      ]
+    }
+  ]
+}

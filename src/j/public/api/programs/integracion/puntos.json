@@ -1,0 +1,171 @@
+{
+  "slug": "integracion",
+  "kicker": "Oficio · puntos del relato",
+  "title": "Lo que suma cuando integras",
+  "intro": "El oficio es el punto que ganas cuando una mecánica entra en la historia y no se queda en la interfaz. La lista y la línea de tiempo cuentan el mismo camino: de observar la casa a poder escribirla.",
+  "pointsName": "Oficio",
+  "pointsTotal": 190,
+  "chartTitle": "Oficio de las últimas semanas",
+  "listIntro": "De un vistazo, el peldaño en el que estás",
+  "timelineIntro": "El mismo camino, leído como escenas",
+  "currentLevelLabel": "Estás aquí",
+  "chart": [
+    { "date": "20 oct", "total": 40, "change": 40 },
+    { "date": "27 oct", "total": 88, "change": 48 },
+    { "date": "3 nov", "total": 120, "change": 32 },
+    { "date": "10 nov", "total": 154, "change": 34 },
+    { "date": "17 nov", "total": 190, "change": 36 }
+  ],
+  "levels": [
+    { "value": 80, "color": "var(--chart-3)" },
+    { "value": 320, "color": "var(--chart-2)" }
+  ],
+  "boost": {
+    "name": "Semana de bienvenida",
+    "status": "active",
+    "description": "Las piezas de esta semana suman el doble de oficio.",
+    "multiplier": 2,
+    "endDate": "2026-11-22T18:00:00+01:00"
+  },
+  "boostCta": "Sigue en esta pantalla",
+  "levelList": [
+    {
+      "id": "observadora",
+      "name": "Observadora",
+      "description": "Escuchas cómo habla la casa antes de escribir.",
+      "points": 0,
+      "iconType": "beginner"
+    },
+    {
+      "id": "narradora",
+      "name": "Narradora",
+      "description": "Ya hay una voz. Las mecánicas empiezan a tener nombre.",
+      "points": 80,
+      "iconType": "novice"
+    },
+    {
+      "id": "integradora",
+      "name": "Integradora",
+      "description": "Racha, insignia y ranking caben en la misma escena.",
+      "points": 180,
+      "iconType": "intermediate"
+    },
+    {
+      "id": "autora",
+      "name": "Autora de la casa",
+      "description": "El relato aguanta sin ti en la sala.",
+      "points": 320,
+      "iconType": "professional"
+    },
+    {
+      "id": "maestra",
+      "name": "Maestra de relato",
+      "description": "Otras cohortes entran por una historia que ya escribiste.",
+      "points": 520,
+      "iconType": "master"
+    }
+  ],
+  "levelTimeline": [
+    {
+      "id": "observadora",
+      "name": "Observadora",
+      "description": "Escuchas cómo habla la casa antes de escribir.",
+      "points": 0
+    },
+    {
+      "id": "narradora",
+      "name": "Narradora",
+      "description": "Ya hay una voz. Las mecánicas empiezan a tener nombre.",
+      "points": 80,
+      "subLevels": [
+        { "name": "Primera escena", "points": 80 },
+        { "name": "Motivo recurrente", "points": 120 }
+      ]
+    },
+    {
+      "id": "integradora",
+      "name": "Integradora",
+      "description": "Racha, insignia y ranking caben en la misma escena.",
+      "points": 180,
+      "subLevels": [
+        { "name": "Borrador", "points": 180 },
+        { "name": "Taller", "points": 230 },
+        { "name": "Publicación", "points": 280 }
+      ]
+    },
+    {
+      "id": "autora",
+      "name": "Autora de la casa",
+      "description": "El relato aguanta sin ti en la sala.",
+      "points": 320
+    },
+    {
+      "id": "maestra",
+      "name": "Maestra de relato",
+      "description": "Otras cohortes entran por una historia que ya escribiste.",
+      "points": 520
+    }
+  ],
+  "awards": [
+    {
+      "id": "a5",
+      "awarded": 36,
+      "date": "2026-11-19T12:00:00+01:00",
+      "total": 190,
+      "trigger": {
+        "id": "voz",
+        "type": "metric",
+        "points": 36,
+        "metricName": "Voz de la casa integrada en el relato"
+      }
+    },
+    {
+      "id": "a4",
+      "awarded": 28,
+      "date": "2026-11-18T12:00:00+01:00",
+      "total": 154,
+      "trigger": {
+        "id": "mapa",
+        "type": "metric",
+        "points": 28,
+        "metricName": "Mapa de jugadores con motivo de juego"
+      }
+    },
+    {
+      "id": "a3",
+      "awarded": 24,
+      "date": "2026-11-16T12:00:00+01:00",
+      "total": 126,
+      "trigger": {
+        "id": "primer",
+        "type": "metric",
+        "points": 24,
+        "metricName": "Primer relato de la cohorte"
+      }
+    },
+    {
+      "id": "a2",
+      "awarded": 40,
+      "date": "2026-11-10T12:00:00+01:00",
+      "total": 102,
+      "trigger": {
+        "id": "bienvenida",
+        "type": "metric",
+        "points": 40,
+        "metricName": "Multiplicador de la semana de bienvenida"
+      }
+    },
+    {
+      "id": "a1",
+      "awarded": 22,
+      "date": "2026-11-04T12:00:00+01:00",
+      "total": 62,
+      "trigger": {
+        "id": "escucha",
+        "type": "metric",
+        "points": 22,
+        "metricName": "Escucha de la casa, pasada a escena"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "focus": "status",
+  "slug": "estado-general",
+  "kicker": "Estado general · la casa",
+  "title": "Cómo está la cohorte ahora",
+  "intro": "Tres podios cuentan lo mismo desde tres oficios distintos: puntos, piezas de relato y días de racha. Debajo, la clasificación completa y los equipos.",
+  "currentUserId": "mara",
+  "boards": [
+    {
+      "id": "podio-oficio",
+      "kind": "podium",
+      "title": "Oficio",
+      "caption": "Corona clásica. Quien más puntos ha integrado.",
+      "medalStyle": "classic",
+      "podiumSize": "default",
+      "rankings": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240, "byline": "Narrativa" },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190, "byline": "Diseño y storytelling" },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175, "byline": "Sistemas" }
+      ]
+    },
+    {
+      "id": "podio-relato",
+      "kind": "podium",
+      "title": "Relato",
+      "caption": "Medalla moderna. Piezas publicadas esta semana.",
+      "medalStyle": "modern",
+      "podiumSize": "default",
+      "rankings": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 22, "byline": "Narrativa" },
+        { "userId": "aina", "userName": "Aina", "rank": 2, "value": 18, "byline": "Investigación" },
+        { "userId": "mara", "userName": "Mara", "rank": 3, "value": 14, "byline": "Diseño y storytelling" }
+      ]
+    },
+    {
+      "id": "podio-racha",
+      "kind": "podium",
+      "title": "Racha",
+      "caption": "Marca mínima. Días seguidos con una pieza.",
+      "medalStyle": "minimal",
+      "podiumSize": "default",
+      "rankings": [
+        { "userId": "mara", "userName": "Mara", "rank": 1, "value": 11, "byline": "Diseño y storytelling" },
+        { "userId": "nuria", "userName": "Nuria", "rank": 2, "value": 9, "byline": "Narrativa" },
+        { "userId": "pol", "userName": "Pol", "rank": 3, "value": 8, "byline": "Motion" }
+      ]
+    },
+    {
+      "id": "clasificacion",
+      "kind": "card",
+      "title": "Clasificación general",
+      "caption": "El podio y la lista viven en la misma superficie. Mara es la fila marcada.",
+      "fromDate": "2026-11-16T12:00:00+01:00",
+      "toDate": "2026-11-20T12:00:00+01:00",
+      "podium": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240, "byline": "Narrativa" },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190, "byline": "Diseño y storytelling" },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175, "byline": "Sistemas" }
+      ],
+      "rankings": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240, "byline": "Narrativa", "rankChange": 0 },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190, "byline": "Diseño y storytelling", "rankChange": 3 },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175, "byline": "Sistemas", "rankChange": -1 },
+        { "userId": "aina", "userName": "Aina", "rank": 4, "value": 160, "byline": "Investigación", "rankChange": 1 },
+        { "userId": "pol", "userName": "Pol", "rank": 5, "value": 140, "byline": "Motion", "rankChange": -2 },
+        { "userId": "vera", "userName": "Vera", "rank": 6, "value": 110, "byline": "Contenido", "rankChange": 0 },
+        { "userId": "iker", "userName": "Iker", "rank": 7, "value": 90, "byline": "Datos", "rankChange": 1 },
+        { "userId": "sol", "userName": "Sol", "rank": 8, "value": 84, "byline": "Investigación", "rankChange": 4 },
+        { "userId": "teo", "userName": "Teo", "rank": 9, "value": 76, "byline": "Sistemas", "rankChange": -1 },
+        { "userId": "rosa", "userName": "Rosa", "rank": 10, "value": 70, "byline": "Relato", "rankChange": 2 },
+        { "userId": "nico", "userName": "Nico", "rank": 11, "value": 61, "byline": "Motion", "rankChange": 0 },
+        { "userId": "elsa", "userName": "Elsa", "rank": 12, "value": 48, "byline": "Contenido", "rankChange": -3 },
+        { "userId": "omar", "userName": "Omar", "rank": 13, "value": 36, "byline": "Datos", "rankChange": 1 }
+      ]
+    },
+    {
+      "id": "equipos",
+      "kind": "rankings",
+      "title": "Equipos",
+      "caption": "La misma lista, sin podio: lo que aporta cada mesa.",
+      "showPagination": false,
+      "rankings": [
+        { "userId": "relato", "userName": "Relato", "rank": 1, "value": 640, "byline": "Nuria, Vera, Rosa", "rankChange": 1 },
+        { "userId": "sistemas", "userName": "Sistemas", "rank": 2, "value": 511, "byline": "Leo, Teo", "rankChange": -1 },
+        { "userId": "oficio", "userName": "Oficio", "rank": 3, "value": 390, "byline": "Mara, Pol, Nico", "rankChange": 2 },
+        { "userId": "investigacion", "userName": "Investigación", "rank": 4, "value": 244, "byline": "Aina, Sol", "rankChange": 0 }
+      ]
+    }
+  ]
+}

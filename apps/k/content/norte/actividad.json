@@ -1,0 +1,16 @@
+{
+  "title": "Actividad",
+  "description": "La unidad de hoy tiene una lectura y un quiz.",
+  "items": [
+    {
+      "to": "/actividad/quiz",
+      "title": "Quiz",
+      "description": "Dos preguntas. Al responder ves si has acertado."
+    },
+    {
+      "to": "/actividad/texto",
+      "title": "Texto",
+      "description": "La lectura de la unidad, sin preguntas."
+    }
+  ]
+}

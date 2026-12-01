@@ -1,0 +1,168 @@
+@import "tailwindcss";
+@import "@prototipos/ui/globals.css";
+
+/* Escanea componentes del paquete UI (shadcn + custom) */
+@source "../../packages/ui/src";
+
+/*
+  Preset de movimiento de este laboratorio (docs/13 §8.3).
+  No es marca: los colores siguen en apps/tokens vía #ds-tokens.
+*/
+:root {
+  --motion-duration-fast: 160ms;
+  --motion-duration-base: 280ms;
+  --motion-ease-emphasized: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-duration-fast: 1ms;
+    --motion-duration-base: 1ms;
+  }
+}
+
+/* El snapshot raíz no se funde: la cabecera se queda quieta. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-group(screen),
+::view-transition-group(hero-player),
+::view-transition-group(panel-stage) {
+  animation-duration: var(--motion-duration-base);
+  animation-timing-function: var(--motion-ease-emphasized);
+}
+
+::view-transition-image-pair(screen),
+::view-transition-image-pair(hero-player),
+::view-transition-image-pair(panel-stage) {
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(screen),
+::view-transition-new(screen),
+::view-transition-old(panel-stage),
+::view-transition-new(panel-stage) {
+  mix-blend-mode: normal;
+  animation-duration: var(--motion-duration-base);
+  animation-timing-function: var(--motion-ease-emphasized);
+  animation-fill-mode: both;
+}
+
+::view-transition-old(screen) {
+  animation-name: vt-out;
+}
+
+::view-transition-new(screen) {
+  animation-name: vt-in;
+}
+
+::view-transition-old(panel-stage) {
+  animation-name: vt-out;
+  animation-duration: var(--motion-duration-fast);
+}
+
+::view-transition-new(panel-stage) {
+  animation-name: vt-in;
+  animation-duration: var(--motion-duration-fast);
+}
+
+html:active-view-transition-type(forward)::view-transition-old(screen) {
+  animation-name: vt-out-forward;
+}
+
+html:active-view-transition-type(forward)::view-transition-new(screen) {
+  animation-name: vt-in-forward;
+}
+
+html:active-view-transition-type(back)::view-transition-old(screen) {
+  animation-name: vt-out-back;
+}
+
+html:active-view-transition-type(back)::view-transition-new(screen) {
+  animation-name: vt-in-back;
+}
+
+html:active-view-transition-type(route) .vt-screen {
+  view-transition-name: screen;
+}
+
+html:active-view-transition-type(route) .vt-hero {
+  view-transition-name: hero-player;
+}
+
+html:active-view-transition-type(stage) .vt-stage {
+  view-transition-name: panel-stage;
+}
+
+@supports not (selector(:active-view-transition-type(route))) {
+  .vt-screen {
+    view-transition-name: screen;
+  }
+
+  .vt-hero {
+    view-transition-name: hero-player;
+  }
+
+  .vt-stage {
+    view-transition-name: panel-stage;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vt-screen,
+  .vt-hero,
+  .vt-stage {
+    view-transition-name: none;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+
+@keyframes vt-out {
+  to {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@keyframes vt-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+@keyframes vt-out-forward {
+  to {
+    opacity: 0;
+    transform: translateX(-28px);
+  }
+}
+
+@keyframes vt-in-forward {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+}
+
+@keyframes vt-out-back {
+  to {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+}
+
+@keyframes vt-in-back {
+  from {
+    opacity: 0;
+    transform: translateX(-28px);
+  }
+}

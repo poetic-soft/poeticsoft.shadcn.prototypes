@@ -1,0 +1,14 @@
+{
+  "programs": [
+    {
+      "slug": "integracion",
+      "title": "Integración: diseño y storytelling",
+      "summary": "Onboarding para aprender a integrar racha, insignias, oficio y ranking en el relato de la casa."
+    },
+    {
+      "slug": "estado-general",
+      "title": "Estado general",
+      "summary": "La casa de un vistazo: tres podios, la clasificación larga y los equipos."
+    }
+  ]
+}

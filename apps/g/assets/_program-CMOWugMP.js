@@ -1,0 +1,1 @@
+import{j as r}from"./main-DHLHMrp2.js";import{u as m}from"./PackContext-Bsa5PyQX.js";function a(){const{pack:t,program:e}=m(),o=t.screens.Home;return r.jsx(o,{programSlug:e.slug,programTitle:e.title,tagline:e.theme.tagline,themeId:e.theme.id})}export{a as component};

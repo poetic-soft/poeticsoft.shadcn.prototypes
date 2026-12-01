@@ -1,0 +1,34 @@
+{
+  "id": "sur",
+  "label": "Cuadrilla Sur",
+  "tokens": "b-a",
+  "routes": [
+    {
+      "id": "shell",
+      "component": "shell",
+      "children": [
+        {
+          "path": "/",
+          "component": "inicio",
+          "loader": "load-json",
+          "data": "content/sur/inicio.json",
+          "menu": { "label": "Inicio", "icon": "home", "order": 1 }
+        },
+        {
+          "path": "/actividad",
+          "component": "texto",
+          "loader": "load-json",
+          "data": "content/sur/texto.json",
+          "menu": { "label": "Actividad", "icon": "book", "order": 2 }
+        },
+        {
+          "path": "/ranking",
+          "component": "ranking",
+          "loader": "load-json",
+          "data": "content/sur/ranking.json",
+          "menu": { "label": "Ranking", "icon": "trophy", "order": 3 }
+        }
+      ]
+    }
+  ]
+}

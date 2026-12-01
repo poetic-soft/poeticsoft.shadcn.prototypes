@@ -1,0 +1,1 @@
+import{j as t}from"./main-DHLHMrp2.js";import{u as e}from"./PackContext-Bsa5PyQX.js";function m(){const{pack:o,program:r}=e(),n=o.screens.Journey;return t.jsx(n,{programSlug:r.slug})}export{m as component};

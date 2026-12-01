@@ -1,0 +1,62 @@
+{
+  "slug": "integracion",
+  "kicker": "Insignias · hitos del oficio",
+  "title": "Lo que ya puedes contar",
+  "intro": "Cada insignia es un momento del onboarding que ya tiene forma de historia. Las cerradas esperan el relato que las desbloquea. Toca una conseguida para ver el momento en que se abre.",
+  "celebrateLabel": "Celebrar el mapa de jugadores",
+  "celebrationId": "mapa-de-jugadores",
+  "confirmLabel": "Seguir el relato",
+  "shareLabel": "Contarlo en la cohorte",
+  "samplesTitle": "Tres estados: cerrada, en curso y conseguida",
+  "milestones": [
+    {
+      "id": "primer-relato",
+      "name": "Primer relato",
+      "description": "El texto con el que la cohorte entiende por qué entra.",
+      "trigger": "metric",
+      "rarity": 58,
+      "achievedAt": "2026-11-16T12:00:00+01:00"
+    },
+    {
+      "id": "mapa-de-jugadores",
+      "name": "Mapa de jugadores",
+      "description": "Personas, motivos y el momento en que el juego aparece.",
+      "trigger": "metric",
+      "rarity": 44,
+      "achievedAt": "2026-11-18T12:00:00+01:00"
+    },
+    {
+      "id": "voz-de-la-casa",
+      "name": "Voz de la casa",
+      "description": "El tono ya suena a la casa. Falta el último acto.",
+      "trigger": "metric",
+      "progress": 64,
+      "rarity": 27,
+      "achievedAt": "2026-11-19T12:00:00+01:00"
+    },
+    {
+      "id": "ritual-de-racha",
+      "name": "Ritual de racha",
+      "description": "Nueve días seguidos con una pieza de relato.",
+      "trigger": "streak",
+      "rarity": 18,
+      "achievedAt": null
+    },
+    {
+      "id": "insignia-de-oficio",
+      "name": "Insignia de oficio",
+      "description": "El nivel Autora de la casa, contado como una escena.",
+      "trigger": "metric",
+      "rarity": 9,
+      "achievedAt": null
+    },
+    {
+      "id": "cierre-de-cohorte",
+      "name": "Cierre de cohorte",
+      "description": "El relato final, cuando el ranking ya tiene sentido.",
+      "trigger": "api",
+      "rarity": 4,
+      "achievedAt": null
+    }
+  ]
+}

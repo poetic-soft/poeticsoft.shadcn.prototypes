@@ -1,0 +1,125 @@
+{
+  "slug": "estado-general",
+  "kicker": "Rankings · cortes de la casa",
+  "title": "La misma cohorte, leída de varias formas",
+  "intro": "Arriba, la semana que eliges cambia el podio y la lista juntos. Debajo, el mismo top 3 en las tres coronas del componente, y la tabla larga con paginación.",
+  "currentUserId": "mara",
+  "selectedRunId": "bienvenida",
+  "runs": [
+    {
+      "id": "bienvenida",
+      "label": "Semana de bienvenida",
+      "title": "Cohorte · semana de bienvenida",
+      "fromDate": "2026-11-16T12:00:00+01:00",
+      "toDate": "2026-11-20T12:00:00+01:00",
+      "podium": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240, "byline": "Narrativa" },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190, "byline": "Diseño y storytelling" },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175, "byline": "Sistemas" }
+      ],
+      "rankings": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240, "byline": "Narrativa", "rankChange": 0 },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190, "byline": "Diseño y storytelling", "rankChange": 3 },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175, "byline": "Sistemas", "rankChange": -1 },
+        { "userId": "aina", "userName": "Aina", "rank": 4, "value": 160, "byline": "Investigación", "rankChange": 1 },
+        { "userId": "pol", "userName": "Pol", "rank": 5, "value": 140, "byline": "Motion", "rankChange": -2 },
+        { "userId": "vera", "userName": "Vera", "rank": 6, "value": 110, "byline": "Contenido", "rankChange": 0 },
+        { "userId": "iker", "userName": "Iker", "rank": 7, "value": 90, "byline": "Datos", "rankChange": 1 },
+        { "userId": "sol", "userName": "Sol", "rank": 8, "value": 84, "byline": "Investigación", "rankChange": 4 },
+        { "userId": "teo", "userName": "Teo", "rank": 9, "value": 76, "byline": "Sistemas", "rankChange": -1 },
+        { "userId": "rosa", "userName": "Rosa", "rank": 10, "value": 70, "byline": "Relato", "rankChange": 2 },
+        { "userId": "nico", "userName": "Nico", "rank": 11, "value": 61, "byline": "Motion", "rankChange": 0 },
+        { "userId": "elsa", "userName": "Elsa", "rank": 12, "value": 48, "byline": "Contenido", "rankChange": -3 }
+      ]
+    },
+    {
+      "id": "taller",
+      "label": "Taller de voz",
+      "title": "Cohorte · taller de voz",
+      "fromDate": "2026-11-09T12:00:00+01:00",
+      "toDate": "2026-11-13T12:00:00+01:00",
+      "podium": [
+        { "userId": "leo", "userName": "Leo", "rank": 1, "value": 210, "byline": "Sistemas" },
+        { "userId": "aina", "userName": "Aina", "rank": 2, "value": 200, "byline": "Investigación" },
+        { "userId": "nuria", "userName": "Nuria", "rank": 3, "value": 188, "byline": "Narrativa" }
+      ],
+      "rankings": [
+        { "userId": "leo", "userName": "Leo", "rank": 1, "value": 210, "byline": "Sistemas", "rankChange": 2 },
+        { "userId": "aina", "userName": "Aina", "rank": 2, "value": 200, "byline": "Investigación", "rankChange": 1 },
+        { "userId": "nuria", "userName": "Nuria", "rank": 3, "value": 188, "byline": "Narrativa", "rankChange": -1 },
+        { "userId": "pol", "userName": "Pol", "rank": 4, "value": 150, "byline": "Motion", "rankChange": 0 },
+        { "userId": "mara", "userName": "Mara", "rank": 5, "value": 132, "byline": "Diseño y storytelling", "rankChange": 2 },
+        { "userId": "vera", "userName": "Vera", "rank": 6, "value": 98, "byline": "Contenido", "rankChange": -1 },
+        { "userId": "iker", "userName": "Iker", "rank": 7, "value": 80, "byline": "Datos", "rankChange": 0 },
+        { "userId": "sol", "userName": "Sol", "rank": 8, "value": 74, "byline": "Investigación", "rankChange": 1 },
+        { "userId": "teo", "userName": "Teo", "rank": 9, "value": 66, "byline": "Sistemas", "rankChange": -2 },
+        { "userId": "rosa", "userName": "Rosa", "rank": 10, "value": 54, "byline": "Relato", "rankChange": 0 },
+        { "userId": "nico", "userName": "Nico", "rank": 11, "value": 41, "byline": "Motion", "rankChange": 1 },
+        { "userId": "elsa", "userName": "Elsa", "rank": 12, "value": 33, "byline": "Contenido", "rankChange": -1 }
+      ]
+    }
+  ],
+  "boards": [
+    {
+      "id": "corona-classic",
+      "kind": "podium",
+      "title": "Corona clásica",
+      "caption": "El top de oficio, con la corona grande.",
+      "medalStyle": "classic",
+      "podiumSize": "lg",
+      "rankings": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240 },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190 },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175 }
+      ]
+    },
+    {
+      "id": "corona-modern",
+      "kind": "podium",
+      "title": "Corona moderna",
+      "caption": "El mismo top, otra marca.",
+      "medalStyle": "modern",
+      "podiumSize": "default",
+      "rankings": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240 },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190 },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175 }
+      ]
+    },
+    {
+      "id": "corona-minimal",
+      "kind": "podium",
+      "title": "Sin corona",
+      "caption": "Solo puesto, nombre y valor.",
+      "medalStyle": "minimal",
+      "podiumSize": "sm",
+      "rankings": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240 },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190 },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175 }
+      ]
+    },
+    {
+      "id": "tabla-larga",
+      "kind": "rankings",
+      "title": "Tabla larga",
+      "caption": "Lista con paginación, tendencia y la fila de Mara marcada. Sin podio.",
+      "showPagination": true,
+      "rankings": [
+        { "userId": "nuria", "userName": "Nuria", "rank": 1, "value": 240, "byline": "Narrativa", "rankChange": 0 },
+        { "userId": "mara", "userName": "Mara", "rank": 2, "value": 190, "byline": "Diseño y storytelling", "rankChange": 3 },
+        { "userId": "leo", "userName": "Leo", "rank": 3, "value": 175, "byline": "Sistemas", "rankChange": -1 },
+        { "userId": "aina", "userName": "Aina", "rank": 4, "value": 160, "byline": "Investigación", "rankChange": 1 },
+        { "userId": "pol", "userName": "Pol", "rank": 5, "value": 140, "byline": "Motion", "rankChange": -2 },
+        { "userId": "vera", "userName": "Vera", "rank": 6, "value": 110, "byline": "Contenido", "rankChange": 0 },
+        { "userId": "iker", "userName": "Iker", "rank": 7, "value": 90, "byline": "Datos", "rankChange": 1 },
+        { "userId": "sol", "userName": "Sol", "rank": 8, "value": 84, "byline": "Investigación", "rankChange": 4 },
+        { "userId": "teo", "userName": "Teo", "rank": 9, "value": 76, "byline": "Sistemas", "rankChange": -1 },
+        { "userId": "rosa", "userName": "Rosa", "rank": 10, "value": 70, "byline": "Relato", "rankChange": 2 },
+        { "userId": "nico", "userName": "Nico", "rank": 11, "value": 61, "byline": "Motion", "rankChange": 0 },
+        { "userId": "elsa", "userName": "Elsa", "rank": 12, "value": 48, "byline": "Contenido", "rankChange": -3 },
+        { "userId": "omar", "userName": "Omar", "rank": 13, "value": 36, "byline": "Datos", "rankChange": 1 }
+      ]
+    }
+  ]
+}

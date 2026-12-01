@@ -1,0 +1,19 @@
+{
+  "name": "@prototipos/app-f",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#components/*": "./components/*.tsx",
+    "#lib/*": "./lib/*.ts",
+    "#hooks/*": "./hooks/*.ts"
+  },
+  "dependencies": {
+    "@prototipos/ui": "*",
+    "@tanstack/react-router": "^1.132.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tanstack/router-plugin": "^1.132.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@prototipos/app-e",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#components/*": "./components/*.tsx",
+    "#lib/*": "./lib/*.ts",
+    "#hooks/*": "./hooks/*.ts"
+  },
+  "dependencies": {
+    "@prototipos/ui": "*",
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "tour",
+  "units": [
+    { "id": "prolog", "title": "Prólogo", "progress": 100, "status": "done" },
+    { "id": "alpe-dhuez", "title": "Alpe d'Huez", "progress": 60, "status": "active" },
+    { "id": "paris", "title": "París", "progress": 0, "status": "locked" }
+  ]
+}

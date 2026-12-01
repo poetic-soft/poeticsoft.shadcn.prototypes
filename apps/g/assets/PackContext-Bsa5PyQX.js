@@ -1,0 +1,1 @@
+import{j as n,r}from"./main-DHLHMrp2.js";const e=r.createContext(null);function a({value:t,children:o}){return n.jsx(e.Provider,{value:t,children:o})}function c(){const t=r.useContext(e);if(!t)throw new Error("usePackContext debe usarse bajo PackProvider");return t}export{a as P,c as u};

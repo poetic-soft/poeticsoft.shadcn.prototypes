@@ -1,0 +1,8 @@
+{
+  "slug": "espacio",
+  "units": [
+    { "id": "marte", "title": "Marte", "progress": 100, "status": "done" },
+    { "id": "venus", "title": "Venus", "progress": 45, "status": "active" },
+    { "id": "jupiter", "title": "Júpiter", "progress": 0, "status": "locked" }
+  ]
+}

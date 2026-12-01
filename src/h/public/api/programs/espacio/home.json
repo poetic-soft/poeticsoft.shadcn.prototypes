@@ -1,0 +1,8 @@
+{
+  "slug": "espacio",
+  "title": "Misión Espacio",
+  "greeting": "Bienvenido a la base",
+  "xp": 1240,
+  "level": 4,
+  "nextUnit": "venus"
+}

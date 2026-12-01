@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img">
+  <rect width="320" height="180" fill="#f4f4f5" />
+  <rect x="36" y="28" width="248" height="124" fill="none" stroke="#404040" stroke-width="3" />
+  <path d="M160 28 v124" fill="none" stroke="#404040" stroke-width="2" stroke-dasharray="6 6" />
+  <rect x="248" y="78" width="36" height="28" fill="#f4f4f5" stroke="#404040" stroke-width="3" />
+  <text x="48" y="52" fill="#404040" font-family="sans-serif" font-size="14">perímetro</text>
+  <text x="252" y="96" fill="#404040" font-family="sans-serif" font-size="12">salida</text>
+</svg>

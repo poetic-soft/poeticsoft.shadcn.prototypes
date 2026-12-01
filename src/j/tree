@@ -1,0 +1,24 @@
+src/j/ — Trophy UI en un onboarding de diseño y storytelling
+│
+├── public/api/                 JSON runtime (→ apps/j/api/). Editar sin rebuild
+│   ├── programs.json           integracion · estado-general
+│   └── programs/integracion/
+│       ├── home.json           PointsBadge, StreakBadge, PointsBoost, StreakCard, MilestoneCard
+│       ├── racha.json          StreakBadge, StreakCard, StreakCalendar (mes y año)
+│       ├── insignias.json      MilestoneBadge, MilestoneGrid, MilestoneList, MilestoneUnlocked
+│       ├── puntos.json         PointsBadge, PointsBoost, PointsChart, PointsLevelsList,
+│       │                       PointsLevelsTimeline, PointsAwards
+│       └── rankings.json       LeaderboardCard (podio + rankings, dos semanas)
+│   └── programs/estado-general/
+│       ├── home.json           tres LeaderboardPodium + LeaderboardCard + lista de equipos
+│       └── rankings.json       card por semana, podios classic/modern/minimal y lista paginada
+│
+├── api/                        TanStack Query: client, keys, queries, tipos
+├── lib/copy.ts                 Español de los props (racha, oficio, rareza)
+├── components/screen-intro.tsx
+├── routes/
+│   ├── index.tsx               selector / 
+│   └── p/$program/             home · racha · insignias · puntos · rankings
+│
+URL: /prototipo/j/p/integracion/
+Recargar JSON en el shell invalida la caché y vuelve a leer apps/j/api/.

@@ -1,0 +1,23 @@
+{
+  "title": "Texto",
+  "description": "Lectura de la unidad. No hay preguntas en esta pantalla.",
+  "heading": "Señalizar el tajo",
+  "paragraphs": [
+    "El tajo se cierra antes de sacar la herramienta. La cinta va en el perímetro, a la altura de la vista, y deja un paso claro hacia la salida.",
+    "Si el trabajo se mueve, se para, se recoge la cinta y se vuelve a marcar. Un límite viejo es peor que no tenerlo."
+  ],
+  "image": "content/shared/plano.svg",
+  "imageAlt": "Plano del tajo: perímetro cerrado y un paso de salida",
+  "notice": {
+    "title": "Aviso",
+    "description": "El tajo queda cerrado hasta que la cinta esté puesta."
+  },
+  "list": {
+    "title": "Orden",
+    "items": [
+      "Marca el perímetro.",
+      "Deja el paso de salida libre.",
+      "Firma el parte y entra."
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Inicio",
+  "description": "Ruta de entrada. Aquí no hay partidas ni puntos.",
+  "progress": { "value": 20, "label": "1 de 5 unidades" },
+  "unidad": {
+    "title": "Lectura de entrada",
+    "description": "Antes del tajo, la cuadrilla sur solo pide leer cómo se entra."
+  }
+}

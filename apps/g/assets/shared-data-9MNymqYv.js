@@ -1,0 +1,1 @@
+const e=[{id:"marte",title:"Marte",progress:100},{id:"venus",title:"Venus",progress:45},{id:"jupiter",title:"Júpiter",progress:0}],r=[{rank:1,name:"Ana",score:980},{rank:2,name:"Luis",score:910},{rank:3,name:"María",score:870}];export{r as R,e as U};

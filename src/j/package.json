@@ -1,0 +1,21 @@
+{
+  "name": "@prototipos/app-j",
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#components/*": "./components/*.tsx",
+    "#lib/*": "./lib/*.ts",
+    "#hooks/*": "./hooks/*.ts",
+    "#api/*": "./api/*.ts"
+  },
+  "dependencies": {
+    "@prototipos/ui": "*",
+    "@tanstack/react-query": "^5.90.0",
+    "@tanstack/react-router": "^1.132.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tanstack/router-plugin": "^1.132.0"
+  }
+}

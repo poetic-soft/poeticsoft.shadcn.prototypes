@@ -1,0 +1,11 @@
+{
+  "slug": "tour",
+  "rankingKey": "general",
+  "title": "Podio general",
+  "updatedAt": "2026-11-19T15:30:00Z",
+  "rows": [
+    { "rank": 1, "name": "Carlos", "score": 1500 },
+    { "rank": 2, "name": "Elena", "score": 1420 },
+    { "rank": 3, "name": "Tú", "score": 1380, "isMe": true }
+  ]
+}

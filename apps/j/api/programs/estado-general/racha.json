@@ -1,0 +1,30 @@
+{
+  "slug": "estado-general",
+  "kicker": "Racha · ritmo de la casa",
+  "title": "Quién no ha dejado enfriar el relato",
+  "intro": "El estado general también mira el ritmo. Mara lleva once días. La pausa del 11 de noviembre es de la cohorte, no un silencio.",
+  "referenceDate": "2026-11-20",
+  "month": "2026-11",
+  "badge": { "length": 11, "subtitle": "de la casa" },
+  "card": {
+    "title": "Racha de la casa",
+    "currentStreak": 11,
+    "longestStreak": 14,
+    "total": 86,
+    "actionLabel": "Así se lee",
+    "howItWorksTitle": "Qué cuenta como día de casa",
+    "howItWorksItems": [
+      "Basta una pieza publicada por cualquiera de la cohorte.",
+      "La racha más larga fueron catorce días de octubre.",
+      "El 11 de noviembre quedó marcado como pausa."
+    ]
+  },
+  "monthTitle": "Noviembre de la casa",
+  "yearTitle": "El año en ritmo",
+  "streak": [
+    { "periodStart": "2026-10-12", "periodEnd": "2026-10-25" },
+    { "periodStart": "2026-11-02", "periodEnd": "2026-11-10" },
+    { "periodStart": "2026-11-11", "periodEnd": "2026-11-11", "usedFreeze": true },
+    { "periodStart": "2026-11-12", "periodEnd": "2026-11-20" }
+  ]
+}

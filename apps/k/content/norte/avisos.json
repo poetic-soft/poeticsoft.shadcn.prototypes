@@ -1,0 +1,18 @@
+{
+  "title": "Avisos",
+  "description": "Lo que la cuadrilla tiene que ver hoy.",
+  "items": [
+    {
+      "id": "tarde",
+      "variant": "default",
+      "title": "Mañana no hay parte de tarde",
+      "description": "La cuadrilla cierra a las 14:00. El andamio se deja recogido."
+    },
+    {
+      "id": "bases",
+      "variant": "destructive",
+      "title": "Revisa las bases antes de abrir el tajo",
+      "description": "Hay una partida pendiente de señalización a las 12:30."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "integracion",
+  "kicker": "Racha · una pieza al día",
+  "title": "El relato no se enfría",
+  "intro": "La racha no es un contador suelto: es el ritmo con el que vas integrando el oficio en la historia de la cohorte. Un día, una pieza. La pausa del día 11 no rompió la voz; un silencio sí lo haría.",
+  "referenceDate": "2026-11-20",
+  "month": "2026-11",
+  "badge": {
+    "length": 6,
+    "subtitle": "de relato"
+  },
+  "card": {
+    "title": "Racha de relato",
+    "currentStreak": 6,
+    "longestStreak": 9,
+    "total": 14,
+    "actionLabel": "Así se lee",
+    "howItWorksTitle": "Reglas que puedes contar",
+    "howItWorksItems": [
+      "Una pieza cuenta: escena, motivo o el nombre de una mecánica dentro del relato.",
+      "La racha más larga fueron los nueve días de octubre, cuando encontraste la voz.",
+      "La pausa del 11 de noviembre está marcada. No es un hueco: es una decisión."
+    ]
+  },
+  "monthTitle": "Noviembre, día a día",
+  "yearTitle": "El año de integración",
+  "streak": [
+    { "periodStart": "2026-10-20", "periodEnd": "2026-10-28" },
+    { "periodStart": "2026-11-02", "periodEnd": "2026-11-06" },
+    { "periodStart": "2026-11-11", "periodEnd": "2026-11-11", "usedFreeze": true },
+    { "periodStart": "2026-11-15", "periodEnd": "2026-11-20" }
+  ]
+}

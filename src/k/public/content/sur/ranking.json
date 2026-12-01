@@ -1,0 +1,11 @@
+{
+  "title": "Ranking",
+  "description": "La misma persona, en la cuadrilla sur. La lista es más corta.",
+  "currentUserId": "ana",
+  "rows": [
+    { "userId": "ana", "userName": "Ana Ruiz", "rank": 1, "value": 40 },
+    { "userId": "pablo", "userName": "Pablo Rey", "rank": 2, "value": 30 },
+    { "userId": "mira", "userName": "Mira Costa", "rank": 3, "value": 20 },
+    { "userId": "jon", "userName": "Jon Vila", "rank": 4, "value": 10 }
+  ]
+}

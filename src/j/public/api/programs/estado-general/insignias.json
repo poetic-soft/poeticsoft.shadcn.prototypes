@@ -1,0 +1,46 @@
+{
+  "slug": "estado-general",
+  "kicker": "Insignias · hitos de la casa",
+  "title": "Lo que la cohorte ya puede contar junta",
+  "intro": "Estas insignias no son de una persona. Son momentos en los que el estado general ya tiene forma de historia.",
+  "celebrateLabel": "Celebrar la cohorte en el podio",
+  "celebrationId": "podio-compartido",
+  "confirmLabel": "Volver al estado",
+  "shareLabel": "Contarlo en la casa",
+  "samplesTitle": "Cerrada, en curso y conseguida",
+  "milestones": [
+    {
+      "id": "podio-compartido",
+      "name": "Podio compartido",
+      "description": "Las tres mesas han estado en un podio esta semana.",
+      "trigger": "metric",
+      "rarity": 40,
+      "achievedAt": "2026-11-18T12:00:00+01:00"
+    },
+    {
+      "id": "tabla-llena",
+      "name": "Tabla llena",
+      "description": "Toda la cohorte tiene al menos una pieza en la clasificación.",
+      "trigger": "metric",
+      "rarity": 33,
+      "achievedAt": "2026-11-19T12:00:00+01:00"
+    },
+    {
+      "id": "racha-de-casa",
+      "name": "Racha de casa",
+      "description": "Once días seguidos. Aún no llega a la marca de octubre.",
+      "trigger": "streak",
+      "progress": 78,
+      "rarity": 22,
+      "achievedAt": "2026-11-20T12:00:00+01:00"
+    },
+    {
+      "id": "equipo-al-frente",
+      "name": "Equipo al frente",
+      "description": "Una mesa sostiene el primer puesto dos semanas.",
+      "trigger": "metric",
+      "rarity": 15,
+      "achievedAt": null
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+src/h/ — TanStack Query + Router loaders (§4.1 ensureQueryData, §8 datos)
+│
+├── public/api/                 Mock API JSON (→ apps/h/api/). Editar sin rebuild
+│   ├── programs.json
+│   └── programs/{slug}/
+│       ├── home.json
+│       ├── journey.json
+│       └── rankings/{key}.json
+│
+├── api/
+│   ├── types.ts                Contratos de respuesta
+│   ├── client.ts               fetch + latencia mock
+│   ├── keys.ts                 query keys por dominio
+│   └── queries.ts              queryOptions (lista, home, journey, ranking)
+│
+├── main.tsx                    QueryClient + Router context { queryClient }
+├── routes/
+│   ├── __root.tsx              createRootRouteWithContext
+│   ├── index.tsx               loader ensureQueryData(list) + useSuspenseQuery
+│   └── p/$program/
+│       ├── route.tsx           prefetch home; nav
+│       ├── index.tsx           home desde cache
+│       ├── journey.tsx         journey query
+│       └── rankings/$ranking.tsx  ranking + invalidateQueries
+│
+Flujo:
+  navegar → loader ensureQueryData → cache llena → componente useSuspenseQuery (sin waterfall)
+  hover (defaultPreload: intent) → precarga código + datos
+  Invalidar → refetch del JSON en apps/h/api/

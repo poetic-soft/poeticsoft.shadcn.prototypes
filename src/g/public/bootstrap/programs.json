@@ -1,0 +1,61 @@
+{
+  "$schema_comment": "Editar apps/g/bootstrap/programs.json y recargar (o navegar de nuevo). Sin rebuild.",
+  "programs": [
+    {
+      "slug": "espacio",
+      "title": "Misión Espacio",
+      "packId": "essential",
+      "tokens": "a-a",
+      "theme": {
+        "id": "space",
+        "tagline": "Explora el sistema solar",
+        "lexicon": {
+          "home": "Base",
+          "journey": "Trayectoria",
+          "rankings": "Clasificación"
+        }
+      },
+      "navigation": [
+        { "key": "home", "to": "/p/$program", "end": true },
+        { "key": "journey", "to": "/p/$program/journey" },
+        {
+          "key": "rankings",
+          "to": "/p/$program/rankings/$ranking",
+          "params": { "ranking": "general" }
+        }
+      ],
+      "features": {
+        "journey": true,
+        "rankings": false
+      }
+    },
+    {
+      "slug": "tour",
+      "title": "Tour Ciclista",
+      "packId": "journey",
+      "tokens": "b-a",
+      "theme": {
+        "id": "cycling",
+        "tagline": "Cada etapa cuenta",
+        "lexicon": {
+          "home": "Meta",
+          "journey": "Etapas",
+          "rankings": "Podio"
+        }
+      },
+      "navigation": [
+        { "key": "home", "to": "/p/$program", "end": true },
+        { "key": "journey", "to": "/p/$program/journey" },
+        {
+          "key": "rankings",
+          "to": "/p/$program/rankings/$ranking",
+          "params": { "ranking": "general" }
+        }
+      ],
+      "features": {
+        "journey": true,
+        "rankings": true
+      }
+    }
+  ]
+}

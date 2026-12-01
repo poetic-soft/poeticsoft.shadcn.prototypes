@@ -1,0 +1,76 @@
+/*
+  Entrada y salida del diálogo.
+  Nombres distintos: Radix Presence solo espera animationend si la
+  animación de cierre no es la misma que la de apertura.
+  translate (centrado) lo pone Tailwind; aquí solo opacity, scale y un
+  desplazamiento corto, que se componen con esa translate.
+*/
+
+@keyframes ui-dialog-overlay-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes ui-dialog-overlay-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes ui-dialog-content-in {
+  from {
+    opacity: 0;
+    scale: 0.96;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ui-dialog-content-out {
+  from {
+    opacity: 1;
+    scale: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    scale: 0.96;
+    transform: translateY(8px);
+  }
+}
+
+.ui-dialog-overlay[data-state="open"] {
+  animation: ui-dialog-overlay-in var(--motion-duration-base, 240ms)
+    var(--motion-ease-emphasized, cubic-bezier(0.2, 0.8, 0.2, 1)) both;
+}
+
+.ui-dialog-overlay[data-state="closed"] {
+  animation: ui-dialog-overlay-out var(--motion-duration-fast, 180ms) ease-in both;
+}
+
+.ui-dialog-content[data-state="open"] {
+  animation: ui-dialog-content-in var(--motion-duration-base, 240ms)
+    var(--motion-ease-emphasized, cubic-bezier(0.2, 0.8, 0.2, 1)) both;
+}
+
+.ui-dialog-content[data-state="closed"] {
+  animation: ui-dialog-content-out var(--motion-duration-fast, 180ms) ease-in both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-dialog-overlay,
+  .ui-dialog-content {
+    animation: none;
+  }
+}

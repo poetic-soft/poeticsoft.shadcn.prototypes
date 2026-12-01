@@ -1,0 +1,7 @@
+{
+  "default": "norte",
+  "tenants": [
+    { "id": "norte", "label": "Norte" },
+    { "id": "sur", "label": "Sur" }
+  ]
+}

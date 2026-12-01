@@ -1,0 +1,45 @@
+/home/penpot/prototipo/          ← monorepo
+├── AGENTS.md
+├── ARCHITECTURE.md
+├── README.md
+├── packages/
+│   └── ui/                      ← @prototipos/ui (shadcn monorepo layout)
+│       ├── components.json
+│       ├── package.json         ← imports #… + exports
+│       └── src/
+│           ├── components/      ← shadcn (button, card, collapsible, …)
+│           │   └── custom/      ← propios (panel)
+│           ├── hooks/
+│           ├── lib/utils.ts
+│           └── styles/globals.css  ← @theme only (valores en apps/tokens)
+├── apps/
+│   ├── tokens/                  ← presets runtime (#ds-tokens)
+│   ├── assets/{images,video,audio}/
+│   ├── a/ … j/                  ← builds Caddy
+├── src/
+│   ├── a/ b/                    ← sin UI package
+│   ├── c/ d/ e/                 ← workspaces + components.json
+│   ├── f/                       ← TanStack Router (routes/, code split)
+│   │   ├── routes/              ← plano + p/$program/{…}
+│   │   └── routeTree.gen.ts
+│   ├── g/                       ← Bootstrap JSON + ExperiencePack
+│   │   ├── public/bootstrap/ · bootstrap/ · packs/ · tree
+│   │   └── routes/p/$program/
+│   ├── h/                       ← TanStack Query + loaders
+│   │   ├── public/api/          ← mock JSON → apps/h/api/
+│   │   ├── api/                 ← client, keys, queries
+│   │   ├── routes/              ← ensureQueryData + useSuspenseQuery
+│   │   └── tree
+│   ├── i/                       ← Motion + View Transitions + Lottie/Rive
+│   │   ├── motion/ · players/ · public/{lottie,rive}
+│   │   ├── routes/              ← / · /paneles · /celebrar
+│   │   └── tree
+│   ├── j/                       ← Trophy UI + Query + JSON
+│   │   ├── public/api/          ← mock JSON → apps/j/api/
+│   │   ├── routes/p/$program/   ← home · racha · insignias · puntos · rankings
+│   │   └── tree
+├── docs/
+│   └── 13-arquitectura-frontend.md  ← spec V5 (referencia de sync)
+
+├── scripts/configure-caddy.sh
+└── tree

@@ -1,0 +1,12 @@
+{
+  "title": "Ranking",
+  "description": "Puntos de la cuadrilla norte esta semana.",
+  "currentUserId": "ana",
+  "rows": [
+    { "userId": "luis", "userName": "Luis Mora", "rank": 1, "value": 120 },
+    { "userId": "ana", "userName": "Ana Ruiz", "rank": 2, "value": 110 },
+    { "userId": "nuria", "userName": "Nuria Sol", "rank": 3, "value": 90 },
+    { "userId": "iker", "userName": "Iker Paz", "rank": 4, "value": 70 },
+    { "userId": "eva", "userName": "Eva Gil", "rank": 5, "value": 40 }
+  ]
+}

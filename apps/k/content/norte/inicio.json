@@ -1,0 +1,9 @@
+{
+  "title": "Inicio",
+  "description": "Oficio en obra. Llevas dos unidades de cinco.",
+  "progress": { "value": 40, "label": "2 de 5 unidades" },
+  "unidad": {
+    "title": "Señalizar el tajo",
+    "description": "Cierra el perímetro antes de que entre el resto de la cuadrilla."
+  }
+}

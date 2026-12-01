@@ -1,0 +1,27 @@
+{
+  "title": "Entrar",
+  "description": "Las partidas de hoy en la cuadrilla norte.",
+  "partidas": [
+    {
+      "id": "andamio",
+      "title": "Parte de andamio",
+      "when": "Hoy, 08:00",
+      "status": "Abierta"
+    },
+    {
+      "id": "senal",
+      "title": "Parte de señalización",
+      "when": "Hoy, 12:30",
+      "status": "Pendiente"
+    }
+  ],
+  "bases": {
+    "title": "Bases de la cuadrilla",
+    "intro": "Antes de abrir una partida, estas tres reglas.",
+    "rules": [
+      "Nadie sube sin el parte firmado.",
+      "La cinta de acotado va antes que la herramienta.",
+      "Si el tajo cambia, se para y se avisa."
+    ]
+  }
+}

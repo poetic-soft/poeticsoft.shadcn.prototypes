@@ -1,0 +1,1 @@
+import{j as e}from"./main-CaRbLbGu.js";const t=({error:r})=>e.jsx("p",{className:"text-sm text-destructive",children:r instanceof Error?r.message:"No se pudo abrir el programa."});export{t as errorComponent};

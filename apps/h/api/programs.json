@@ -1,0 +1,14 @@
+{
+  "programs": [
+    {
+      "slug": "espacio",
+      "title": "Misión Espacio",
+      "summary": "Programa de onboarding espacial"
+    },
+    {
+      "slug": "tour",
+      "title": "Tour Ciclista",
+      "summary": "Competición por etapas"
+    }
+  ]
+}
