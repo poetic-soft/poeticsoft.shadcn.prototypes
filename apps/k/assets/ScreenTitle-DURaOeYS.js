@@ -1,0 +1,1 @@
+import{j as e}from"./main-Duz_wcys.js";function l({title:s,description:t}){return e.jsxs("header",{className:"mb-4",children:[e.jsx("h2",{className:"text-xl font-semibold tracking-tight",children:s}),t?e.jsx("p",{className:"mt-1 text-sm text-muted-foreground",children:t}):null]})}export{l as S};

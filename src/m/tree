@@ -1,0 +1,17 @@
+src/m/ — Lienzo para ensayar Zdog
+│
+├── package.json / components.json / tsconfig / vite* / index.*
+├── main.tsx                  Arranca el escenario
+├── stage.tsx                 Un lienzo a pantalla completa + conmutador
+└── index.css                 @theme del UI; el lienzo ocupa el viewport
+
+Los modelos viven en @prototipos/ui.
+  components/custom/zdog-a.tsx         ZdogA, círculo delante y cuadrado detrás.
+  components/custom/zdog-b.tsx         ZdogB, mandala. Anclas radiales, pétalos en X y Z.
+
+Illustration sobre un canvas. zoom, dragRotate y updateRenderGraph en cada frame.
+El arrastre gira la escena y detiene el giro automático.
+resize mide el lienzo y sube el buffer con devicePixelRatio.
+?modelo=zdog-b|zdog-a elige cuál.
+
+URL: /prototipo/m/

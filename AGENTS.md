@@ -24,7 +24,7 @@ Monorepo alineado con el modelo [shadcn monorepo](https://ui.shadcn.com/docs/mon
 | `packages/ui/src/components/custom/` | Propios (p. ej. `panel`) |
 | `packages/ui/src/styles/globals.css` | `@theme` + base (sin valores de marca) |
 | `packages/ui/components.json` | CLI shadcn del paquete UI |
-| `src/c` … `src/k` | Apps workspace + `components.json` |
+| `src/c` … `src/m` | Apps workspace + `components.json` |
 | `apps/tokens/*.css` | Presets intercambiables (valores) |
 | `apps/{a…i}/` | Builds servidos por Caddy |
 | `src/g/public/bootstrap/` | JSON runtime (se copia a `apps/g/bootstrap/`) |
@@ -45,6 +45,8 @@ Monorepo alineado con el modelo [shadcn monorepo](https://ui.shadcn.com/docs/mon
 | **i** | `/prototipo/i/` | Motion, View Transitions, dotLottie, Rive, canvas-confetti |
 | **j** | `/prototipo/j/` | Trophy UI (racha, insignias, oficio, ranking) + Query + JSON |
 | **k** | `/prototipo/k/` | Player 0.0.1. Rutas ensambladas en runtime desde JSON. Dos tenants |
+| **l** | `/prototipo/l/` | Lienzo a pantalla completa para efectos (shader, three.js, pixi) |
+| **m** | `/prototipo/m/` | Lienzo Zdog. `zdog-b` mandala, `zdog-a` el modelo de la guía |
 
 ### Sync con `docs/13` (estado)
 
@@ -60,6 +62,8 @@ Monorepo alineado con el modelo [shadcn monorepo](https://ui.shadcn.com/docs/mon
 | Motion, View Transitions, Lottie/Rive, confetti | i (`src/i/tree`) |
 | Trophy UI (streak, milestone, points, leaderboard) | j (`src/j/tree`, JSON en `apps/j/api/`) |
 | Player 0.0.1 + árbol de rutas desde JSON (dos tenants) | k (`src/k/tree`, JSON en `apps/k/tenants/`) |
+| Lienzo de efectos (`clouds-*`, `net-a`, `via-a` shader, `via-b` Infinite Lights) | l (`src/l/tree`, `components/custom/`) |
+| Lienzo Zdog (`ZdogA` guía, `ZdogB` mandala) | m (`src/m/tree`, `components/custom/`) |
 
 **Siguiente sync (pendiente):** tema/IconSet completo · player-kit · host módulos (`kind → import()`).
 
@@ -70,7 +74,7 @@ Monorepo alineado con el modelo [shadcn monorepo](https://ui.shadcn.com/docs/mon
 3. **Valores** de look → `apps/tokens/*.css` + `<link id="ds-tokens">`.  
    **Puente** Tailwind → `packages/ui/src/styles/globals.css` (apps c–h lo importan).  
    No meter `:root { --primary: … }` en el globals del paquete.
-4. Apps c–k: `@import "@prototipos/ui/globals.css"` + `@source "../../packages/ui/src"`.
+4. Apps c–l: `@import "@prototipos/ui/globals.css"` + `@source "../../packages/ui/src"`.
 5. Imports de UI (docs monorepo):
    ```ts
    import { Button } from "@prototipos/ui/components/button";
@@ -93,7 +97,8 @@ npm run build:h    # TanStack Query + mock API
 npm run build:i    # Motion + View Transitions + Lottie/Rive + confetti
 npm run build:j    # Trophy UI + Query + JSON de onboarding
 npm run build:k    # Player: router JSON en runtime + dos tenants
-npm run build      # a…k
+npm run build:l    # Lienzo de shaders (WebGL2)
+npm run build      # a…l
 
 # Añadir componente shadcn al paquete UI:
 cd packages/ui && npx shadcn@latest add button
@@ -106,7 +111,7 @@ sudo bash scripts/configure-caddy.sh   # solo si cambian rutas
 
 ## 6. Checklist: nuevo componente
 
-1. ¿Existe en [shadcn/ui](https://ui.shadcn.com/docs/components) o en un registro (`@trophy`)? → `npx shadcn@latest add <nombre>` (desde `packages/ui` o `src/c`…`src/k`).
+1. ¿Existe en [shadcn/ui](https://ui.shadcn.com/docs/components) o en un registro (`@trophy`)? → `npx shadcn@latest add <nombre>` (desde `packages/ui` o `src/c`…`src/m`).
 2. Cae en `packages/ui/src/components/`.
 3. Custom → `packages/ui/src/components/custom/`; justificar.
 4. Rebuild apps consumidoras.
@@ -119,5 +124,5 @@ sudo bash scripts/configure-caddy.sh   # solo si cambian rutas
 | `:root` de marca en `globals.css` del UI | `apps/tokens` + `#ds-tokens` |
 | `import from "@prototipos/ui"` (barril) | `@prototipos/ui/components/button` |
 | Custom dentro de `components/` suelto | `components/custom/` |
-| `@source` en apps a/b | Solo c–k |
+| `@source` en apps a/b | Solo c–l |
 | Inventar rutas desde el JSON bootstrap | Solo claves del catálogo fijo (§4.2) |

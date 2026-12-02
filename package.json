@@ -11,7 +11,9 @@
     "src/h",
     "src/i",
     "src/j",
-    "src/k"
+    "src/k",
+    "src/l",
+    "src/m"
   ],
   "scripts": {
     "build": "npm run build:all",
@@ -26,7 +28,9 @@
     "build:i": "vite build --config src/i/vite.config.ts && tsc -p src/i",
     "build:j": "vite build --config src/j/vite.config.ts && tsc -p src/j",
     "build:k": "vite build --config src/k/vite.config.ts && tsc -p src/k",
-    "build:all": "npm run build:a && npm run build:b && npm run build:c && npm run build:d && npm run build:e && npm run build:f && npm run build:g && npm run build:h && npm run build:i && npm run build:j && npm run build:k"
+    "build:l": "vite build --config src/l/vite.config.ts && tsc -p src/l",
+    "build:m": "vite build --config src/m/vite.config.ts && tsc -p src/m",
+    "build:all": "npm run build:a && npm run build:b && npm run build:c && npm run build:d && npm run build:e && npm run build:f && npm run build:g && npm run build:h && npm run build:i && npm run build:j && npm run build:k && npm run build:l && npm run build:m"
   },
   "dependencies": {
     "@prototipos/ui": "*",

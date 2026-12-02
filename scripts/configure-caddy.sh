@@ -1,5 +1,5 @@
 #!/bin/bash
-# Sirve apps/index.html, apps/{a…k}, apps/tokens y apps/assets
+# Sirve apps/index.html, apps/{a…m}, apps/tokens y apps/assets
 # Uso: sudo bash /home/penpot/prototipo/scripts/configure-caddy.sh
 set -euo pipefail
 
@@ -21,12 +21,12 @@ path = Path("/etc/caddy/Caddyfile")
 text = path.read_text()
 
 ROOT = "/home/penpot/prototipo/apps"
-APPS = {k: f"{ROOT}/{k}" for k in "abcdefghijk"}
+APPS = {k: f"{ROOT}/{k}" for k in "abcdefghijklm"}
 TOKENS = f"{ROOT}/tokens"
 ASSETS = f"{ROOT}/assets"
 
 redirs = "\n".join(
-    f"\tredir /prototipo/{k} /prototipo/{k}/ 308" for k in "abcdefghijk"
+    f"\tredir /prototipo/{k} /prototipo/{k}/ 308" for k in "abcdefghijklm"
 ) + "\n\tredir /prototipo/tokens /prototipo/tokens/ 308\n\tredir /prototipo/assets /prototipo/assets/ 308"
 
 handles = "\n\n".join(
@@ -35,7 +35,7 @@ handles = "\n\n".join(
 \t\ttry_files {{path}} /index.html
 \t\tfile_server
 \t}}"""
-    for k in "abcdefghijk"
+    for k in "abcdefghijklm"
 )
 
 block = f"""penpot.poeticsoft.com {{
@@ -85,7 +85,7 @@ print("Caddyfile updated:")
 print(f"  /prototipo/ → {ROOT}/index.html")
 print(f"  /prototipo/tokens → {TOKENS}")
 print(f"  /prototipo/assets → {ASSETS}")
-for k in "abcdefghijk":
+for k in "abcdefghijklm":
     print(f"  /prototipo/{k} → {APPS[k]}")
 PY
 

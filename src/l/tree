@@ -1,0 +1,26 @@
+src/l/ — Lienzo de efectos (shader, three.js, pixi, …)
+│
+├── package.json / components.json / tsconfig / vite* / index.*
+├── main.tsx                  Arranca el escenario
+├── stage.tsx                 Un lienzo a pantalla completa + conmutador de efectos
+└── index.css                 @theme del UI; el lienzo ocupa el viewport
+
+Los efectos viven en @prototipos/ui, cada uno con su WebGL y su gesto.
+Al desmontar sueltan el contexto (webgl2.ts); el navegador solo admite unos pocos.
+  components/custom/clouds-a.tsx       CloudsA, terreno. El puntero gira la cámara.
+  components/custom/clouds-b.tsx       CloudsB, CLOUDS de Vanta. El puntero mueve la cámara.
+  components/custom/net-a.tsx          NetA, red. El puntero desplaza las capas.
+  components/custom/via-a.tsx          ViaA, vía en shader. El puntero dirige.
+  components/custom/via-b.tsx          ViaB, Infinite Lights (Codrops). Pulsar acelera.
+  components/custom/infinite-lights/   escena Three.js extraída del repo
+
+?efecto=…|via-a|via-b elige cuál, y el conmutador escribe ese query.
+Siguientes ensayos: otro componente y una entrada en stage.tsx.
+clouds-a recorta el buffer a 320 px en el lado largo.
+clouds-b dibuja a un tercio de la densidad de píxeles, como Vanta.
+net-a y via-a se dibujan a píxeles de pantalla, con tope de 1920, para que el trazo no se pixele.
+En un hueco pequeño del interface el canvas ya es menor y no llega al tope.
+Al salir el puntero, la interacción vuelve al centro.
+prefers-reduced-motion deja el tiempo quieto (t = 8); el giro del puntero sigue.
+
+URL: /prototipo/l/

@@ -333,6 +333,58 @@
             </div>
           </a>
         </li>
+        <li>
+          <a href="/prototipo/l/">
+            <span class="letter">l</span>
+            <div class="copy">
+              <h2>Shaders</h2>
+              <p class="desc">
+                Estudia un lienzo a pantalla completa para ensayar efectos
+                (shader, three.js, pixi). No hay router: la página es el
+                escenario y los botones cambian el efecto
+                (<code>?efecto=clouds-a</code>, <code>clouds-b</code>,
+                <code>net-a</code>, <code>via-a</code> o <code>via-b</code>).
+                <code>clouds-a</code> es un terreno volumétrico,
+                <code>clouds-b</code> las nubes de Vanta, <code>net-a</code> una
+                red, <code>via-a</code> una vía en shader y <code>via-b</code>
+                la carretera de luces de Infinite Lights, todos en WebGL,
+                componentes propios en <code>components/custom</code> porque no
+                hay equivalente en shadcn. Cada uno lleva su propia interacción.
+                El color del efecto vive en el
+                shader; el contenedor solo usa tokens semánticos. En
+                <code>clouds-a</code> el buffer se recorta a 320 px.
+                <code>net-a</code> y <code>via-a</code> se dibujan a píxeles
+                de pantalla, hasta 1920, para que los trazos no se pixelen.
+                <code>clouds-b</code> dibuja a un tercio de la densidad de píxeles.
+                En un hueco
+                pequeño del interface el canvas ya es menor y no llega al tope.
+                En <code>clouds-a</code> el puntero gira la cámara. En
+                <code>clouds-b</code> el puntero mueve la cámara alrededor de
+                las nubes. En
+                <code>net-a</code> el puntero desplaza la red; en
+                <code>via-a</code>, dirige la vía. En
+                <code>via-b</code> mantener pulsado acelera. Al salir, el gesto
+                vuelve al reposo.
+              </p>
+            </div>
+          </a>
+        </li>
+        <li>
+          <a href="/prototipo/m/">
+            <span class="letter">m</span>
+            <div class="copy">
+              <h2>Zdog</h2>
+              <p class="desc">
+                Lienzo para ensayar Zdog, el dibujo pseudo-3D sobre canvas.
+                <code>zdog-b</code> es una mandala: pétalos repetidos con
+                anclas, inclinados y separados en profundidad.
+                <code>zdog-a</code> es el círculo y el cuadrado de la guía.
+                La escena gira sola hasta que se arrastra. El color del modelo
+                es el del dibujo; el contenedor usa tokens semánticos.
+              </p>
+            </div>
+          </a>
+        </li>
       </ol>
     </main>
   </body>

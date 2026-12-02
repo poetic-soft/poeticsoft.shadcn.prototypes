@@ -3,6 +3,7 @@ export interface Partida {
   title: string;
   when: string;
   status: string;
+  to?: string;
 }
 
 export interface EntrarData {

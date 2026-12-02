@@ -1,4 +1,4 @@
-import { useLoaderData } from "@tanstack/react-router";
+import { Link, useLoaderData } from "@tanstack/react-router";
 import { Badge } from "@prototipos/ui/components/badge";
 import { Button } from "@prototipos/ui/components/button";
 import {
@@ -26,9 +26,9 @@ export default function Entrar() {
     <div>
       <ScreenTitle title={data.title} description={data.description} />
       <ul className="flex flex-col gap-3">
-        {data.partidas.map((partida) => (
-          <li key={partida.id}>
-            <Card>
+        {data.partidas.map((partida) => {
+          const card = (
+            <Card className={partida.to ? "transition-colors hover:bg-accent" : undefined}>
               <CardHeader>
                 <CardTitle>{partida.title}</CardTitle>
                 <CardDescription>{partida.when}</CardDescription>
@@ -37,8 +37,19 @@ export default function Entrar() {
                 <Badge variant="secondary">{partida.status}</Badge>
               </CardContent>
             </Card>
-          </li>
-        ))}
+          );
+          return (
+            <li key={partida.id}>
+              {partida.to ? (
+                <Link to={partida.to} className="block">
+                  {card}
+                </Link>
+              ) : (
+                card
+              )}
+            </li>
+          );
+        })}
       </ul>
       <Dialog>
         <DialogTrigger asChild>

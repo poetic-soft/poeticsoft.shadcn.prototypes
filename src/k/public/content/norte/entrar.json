@@ -6,13 +6,15 @@
       "id": "andamio",
       "title": "Parte de andamio",
       "when": "Hoy, 08:00",
-      "status": "Abierta"
+      "status": "Abierta",
+      "to": "/inicio"
     },
     {
       "id": "senal",
       "title": "Parte de señalización",
       "when": "Hoy, 12:30",
-      "status": "Pendiente"
+      "status": "Pendiente",
+      "to": "/inicio"
     }
   ],
   "bases": {

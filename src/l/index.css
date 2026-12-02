@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "@prototipos/ui/globals.css";
+
+/* Escanea componentes del paquete UI (shadcn + custom) */
+@source "../../packages/ui/src";
+
+html,
+body,
+#root {
+  height: 100%;
+}

@@ -48,6 +48,7 @@ Al terminar: ficheros tocados, rebuild/Caddy, commit/push.
 | h | …/prototipo/h/ | TanStack Query + ensureQueryData |
 | i | …/prototipo/i/ | Motion, View Transitions, Lottie, Rive, confetti |
 | j | …/prototipo/j/ | Trophy UI + Query + JSON de onboarding |
+| m | …/prototipo/m/ | Lienzo Zdog |
 
 ## Comandos
 

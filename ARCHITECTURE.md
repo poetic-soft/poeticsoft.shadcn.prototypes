@@ -180,7 +180,7 @@ No hay servidor de desarrollo en el flujo oficial.
 
 ### 4.3 `index.css` de cada app
 
-**Apps c–j** (usan UI):
+**Apps c–l** (usan UI):
 
 ```css
 @import "tailwindcss";
@@ -221,7 +221,7 @@ packages/ui/
     styles/globals.css  @theme + @custom-variant dark + @layer base
 ```
 
-Workspaces npm: `packages/*`, `src/c`…`src/k` (cada uno con `components.json`).
+Workspaces npm: `packages/*`, `src/c`…`src/l` (cada uno con `components.json`).
 
 ### 5.4 App F — TanStack Router
 
@@ -287,9 +287,36 @@ Player 0.0.1 (dock abajo). El árbol no está en ficheros de ruta: al arrancar s
 - El quiz es el único flujo con estado. No hay `beforeLoad`
 - Mapa: [`src/k/tree`](./src/k/tree) · URL: `/prototipo/k/`
 
+### 5.11 App L — lienzo de efectos
+
+Un lienzo a pantalla completa. No hay router: los botones cambian el efecto y dejan `?efecto=` en la URL.
+
+- `CloudsA` (`clouds-a.tsx`): terreno volumétrico. El puntero gira la cámara.
+- `CloudsB` (`clouds-b.tsx`): [CLOUDS de Vanta](https://github.com/tengbao/vanta/blob/master/src/vanta.clouds.js) (Teng Bao, MIT). Volumen con nivel de detalle. El puntero mueve la cámara alrededor y la mirada también deriva sola.
+- `NetA` (`net-a.tsx`): red de puntos. El puntero desplaza las capas (`u_mouse`).
+- `ViaA` (`via-a.tsx`): vía en shader. El puntero la dirige (`u_steer`): a los lados gira, arriba acelera.
+- `ViaB` (`via-b.tsx`): carretera de luces extraída de [Infinite Lights](https://github.com/Anemolo/Infinite-Lights) (Anemolo / Codrops). Three.js r109 y postprocessing 6.8.5. Mantener pulsado acelera. Cada efecto lleva su gesto. Al desmontar suelta el contexto: el navegador solo admite unos pocos.
+- El color del efecto vive en el shader. El contenedor solo usa tokens semánticos (`bg-background`, `text-muted-foreground`).
+- En `clouds-a` el buffer se recorta a 320 px en el lado largo: el march no cabe a resolución nativa. `clouds-b` dibuja a un tercio de la densidad de píxeles, como Vanta (`scale` 3, 12 en móvil). `net-a` y `via-a` se dibujan a píxeles de pantalla, hasta 1920 en el lado largo. En un hueco pequeño el canvas ya es menor y no llega al tope. `clouds-b` y `via-b` se cargan al elegirlos, así Three.js no entra en el primer paquete.
+- En `clouds-a`, `net-a` y `via-a` el puntero, o las flechas con el foco, vuelve al centro al salir. `clouds-a` gira la cámara; `clouds-b` mueve la cámara alrededor de las nubes y la deja donde está; `net-a` desplaza la red; `via-a` dirige la vía.
+- `prefers-reduced-motion` deja el tiempo quieto. El giro del puntero sigue.
+- Three.js, Pixi u otro shader entran como otro componente custom y se montan en el mismo lienzo.
+- Mapa: [`src/l/tree`](./src/l/tree) · URL: `/prototipo/l/`
+
+### 5.12 App M — Zdog
+
+Un lienzo a pantalla completa para ensayar [Zdog](https://zzz.dog/getting-started) (David DeSandro, MIT). No hay router.
+
+- `ZdogA` (`zdog-a.tsx`): el modelo de la guía. Un `Ellipse` delante (`translate.z` positivo) y un `Rect` detrás.
+- `ZdogB` (`zdog-b.tsx`): mandala. Cada pétalo es un `Ellipse` de dos cuartos colgado de un `Anchor` girado en Z. Varias coronas se inclinan en X y se separan en Z. El centro es un `Hemisphere`, con aros, radios (`Shape`) y cuentas. Un `Group` con `updateSort` ordena la profundidad.
+- Los dos usan `Illustration` sobre un `canvas`, `zoom` según el lado corto, `dragRotate` y `updateRenderGraph` en cada frame. `?modelo=` elige cuál.
+- El arrastre gira la escena y detiene el giro automático. `resize` mide el lienzo y multiplica el buffer por `devicePixelRatio`.
+- El color del modelo es el del ejemplo. El contenedor usa `bg-background`.
+- Mapa: [`src/m/tree`](./src/m/tree) · URL: `/prototipo/m/`
+
 ### 5.7 Sync con docs/13 (checkpoint)
 
-Cubierto: tokens/marca · UI shadcn · assets · router split · pack lazy · bootstrap JSON · Query/loaders · laboratorio de animación (app i) · superficies Trophy de racha, insignias, puntos y ranking (app j) · Player 0.0.1 con el árbol de rutas leído de JSON (app k).  
+Cubierto: tokens/marca · UI shadcn · assets · router split · pack lazy · bootstrap JSON · Query/loaders · laboratorio de animación (app i) · superficies Trophy de racha, insignias, puntos y ranking (app j) · Player 0.0.1 con el árbol de rutas leído de JSON (app k) · lienzo de efectos WebGL (app l).  
 Pendiente: IconSet/tema completo · player-kit · registro módulos actividad.
 
 ### 5.2 Consumo en apps
@@ -314,6 +341,8 @@ cd packages/ui && npx shadcn@latest add button
 | Alert, Progress, RadioGroup | `components/` | Catálogo shadcn (App K) |
 | Streak*, Milestone*, Points*, Leaderboard* | `components/` | Registro Trophy (App J) |
 | Panel | `components/custom/` | Custom; `bg-panel` (App D) |
+| CloudsA, CloudsB, NetA, ViaA, ViaB | `components/custom/` | Custom; cada efecto con su gesto. ViaB es Infinite Lights (App L) |
+| ZdogA, ZdogB | `components/custom/` | Custom; guía y mandala Zdog (App M) |
 | cn | `lib/utils` | |
 
 La app elige el preset (`#ds-tokens`); la UI no conoce `a-a` / `brand-500`.
@@ -345,6 +374,7 @@ Los prototipos son `handle_path` **antes** de ese proxy.
 | `/prototipo/i/*` | `/home/penpot/prototipo/apps/i` |
 | `/prototipo/j/*` | `/home/penpot/prototipo/apps/j` |
 | `/prototipo/k/*` | `/home/penpot/prototipo/apps/k` |
+| `/prototipo/l/*` | `/home/penpot/prototipo/apps/l` |
 
 Script: `scripts/configure-caddy.sh` (reescribe el bloque `penpot.poeticsoft.com` del Caddyfile y hace `systemctl reload caddy`).
 
@@ -361,7 +391,7 @@ Cada app usa `try_files {path} /index.html` por si en el futuro hay rutas client
 
 - Remoto: `origin` → `git@github.com:Kaldeera/playmotiv.cloud.v5.prototypes.git`
 - En este host: SSH con `~/.ssh/id_ed25519_github` y `core.sshCommand = ssh -F ~/.ssh/config` (evita un problema de permisos del ssh_config del sistema).
-- Se versionan también los **builds** en `apps/{a…k}/` para que Caddy sirva tras clone/pull sin obligatoriedad de build inmediato (igual conviene rebuild tras cambios de fuente).
+- Se versionan también los **builds** en `apps/{a…l}/` para que Caddy sirva tras clone/pull sin obligatoriedad de build inmediato (igual conviene rebuild tras cambios de fuente).
 - `src/f|g|h|i/routeTree.gen.ts` lo genera el plugin de TanStack en build; conviene versionarlo tras el `build:*` correspondiente.
 - `node_modules/` está en `.gitignore`.
 

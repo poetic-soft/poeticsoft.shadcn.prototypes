@@ -1,0 +1,10 @@
+{
+  "name": "@prototipos/app-l",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@prototipos/ui": "*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
